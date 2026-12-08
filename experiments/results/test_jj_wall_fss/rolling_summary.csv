@@ -1,0 +1,1 @@
+timestamp,config_id,phase,fss_design_freq_hz,fss_r_srr_m,fss_gap_m,drive_freq_ghz,decoh_A,decoh_B,cos_joint_vs_r1,magnitude_ratio,n_joint_peaks,boundary_vertex_leakage_score,novel_total_power,transmission_db,elapsed_s,diverged

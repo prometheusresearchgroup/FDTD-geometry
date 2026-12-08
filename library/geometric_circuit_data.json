@@ -1,0 +1,377 @@
+{
+  "faces": {
+    "linear": [
+      "point",
+      "point"
+    ],
+    "triangle": [
+      "tri"
+    ],
+    "square_planar": [
+      "sq"
+    ],
+    "tetrahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "trigonal_bipyramid": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "square_pyramid": [
+      "sq",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "octahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "trigonal_prism": [
+      "tri",
+      "tri",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "cube": [
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "square_antiprism": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "sq",
+      "sq"
+    ],
+    "pentagonal_bipyramid": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "icosahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ],
+    "cuboctahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "dodecahedron": [
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent"
+    ],
+    "trigonal_prism_generic": [
+      "tri",
+      "tri",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "square_prism": [
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "pentagonal_prism": [
+      "pent",
+      "pent",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "hexagonal_prism": [
+      "hex",
+      "hex",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "heptagonal_prism": [
+      "hept",
+      "hept",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq"
+    ],
+    "truncated_tetrahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "hex",
+      "hex",
+      "hex",
+      "hex"
+    ],
+    "truncated_octahedron": [
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "sq",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex"
+    ],
+    "fullerene_c60": [
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "pent",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex",
+      "hex"
+    ],
+    "stellated_octahedron": [
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri",
+      "tri"
+    ]
+  },
+  "combinations": {
+    "('tetrahedron', 'tetrahedron', 'tri')": {
+      "result": "diamond_lattice_unit",
+      "description": "Corner-sharing tetrahedra = diamond structure.",
+      "circuit": "LOCKED connected to LOCKED through shared vertex (not face). Each tet traps frequency. The vertex connection allows MINIMAL transfer. This is the most resistive circuit \u2014 maximum insulation."
+    },
+    "('tetrahedron', 'octahedron', 'tri')": {
+      "result": "truncated_tetrahedron_fragment",
+      "description": "Tet capping an oct face. Creates a composite with mixed symmetry.",
+      "circuit": "LOCKED connected to CHANNELED. The tet traps frequency; the oct channels it along axes. At the junction, frequency either stays trapped (tet wins) or gets pulled into a channel (oct wins). This is a DIODE \u2014 frequency flows one direction preferentially."
+    },
+    "('octahedron', 'octahedron', 'tri')": {
+      "result": "edge_sharing_octahedra",
+      "description": "Two octahedra sharing a triangular face. Common in perovskite and rock salt structures.",
+      "circuit": "Two CHANNELED units connected. The channels can align or oppose. Aligned = continuous channel (conductor path). Opposed = antiferromagnetic coupling."
+    },
+    "('cube', 'cube', 'sq')": {
+      "result": "extended_cubic_lattice",
+      "description": "Cubes sharing square faces = the simple cubic lattice.",
+      "circuit": "The simplest periodic circuit. Each cube passes frequency to 6 neighbors through square faces. The square face is the interface. Frequency distributes along 3 perpendicular directions."
+    },
+    "('cube', 'octahedron', 'sq')": {
+      "result": "cuboctahedron_framework",
+      "description": "Cube + octahedron sharing a square face. This is the NaCl/rock salt motif.",
+      "circuit": "BRIDGE connected to CHANNEL. The cube provides the twist pathway; the oct provides the channel. Together they create a 3D network where frequency both flows (cube) and channels (oct). This is the basic conductor circuit."
+    },
+    "('trigonal_prism', 'trigonal_prism', 'sq')": {
+      "result": "layered_stack",
+      "description": "Prisms stacking through square faces = the MoS2 layered structure.",
+      "circuit": "LAYERED connected to LAYERED. The square face interface between layers is the weak link. Frequency flows freely within each prism (in-plane) but leaks across the square face junction. This IS the semiconductor/lubricant circuit."
+    },
+    "('trigonal_prism', 'trigonal_prism', 'tri')": {
+      "result": "hexagonal_channel",
+      "description": "Prisms sharing triangular caps = hexagonal column.",
+      "circuit": "Creates a 1D channel along the column axis. Frequency flows along the column but not perpendicular to it. This is a WIRE \u2014 directional transmission."
+    },
+    "('icosahedron', 'icosahedron', 'tri')": {
+      "result": "boron_icosahedra_chain",
+      "description": "Icosahedra sharing triangular faces = boron structure.",
+      "circuit": "FRUSTRATED connected to FRUSTRATED. The {5}-fold lock in each ico prevents easy transfer. Frequency resonates within each ico but barely passes to the next. Creates standing waves = extreme hardness."
+    },
+    "('cuboctahedron', 'octahedron', 'tri')": {
+      "result": "fcc_lattice_unit",
+      "description": "Cuboctahedra and octahedra alternating = FCC lattice.",
+      "circuit": "DISTRIBUTED + CHANNELED alternating. The cuboct distributes frequency uniformly; the oct channels it along axes. Together they create the best conductor circuit: uniform distribution + directional channels = frequency goes everywhere efficiently."
+    },
+    "('cuboctahedron', 'cuboctahedron', 'sq')": {
+      "result": "fcc_close_packed",
+      "description": "Adjacent cuboctahedra sharing square faces in FCC.",
+      "circuit": "DISTRIBUTED + DISTRIBUTED. Maximum pathway connectivity. Frequency transfers easily through the large square interface. This is the HIGHEST conductivity circuit."
+    },
+    "('torus_7', 'torus_7', 'stacked')": {
+      "result": "groel_double_ring",
+      "description": "Two 7-fold tori stacked = GroEL chaperonin.",
+      "circuit": "STABILIZER \u00d7 2. The double ring creates a cavity between the rings where frequency is held from BOTH sides. This is a CONTAINMENT circuit \u2014 frequency enters the cavity and is held by the geometric trap from above and below. The protein folding cavity."
+    },
+    "('pentagon', 'hexagon', 'edge')": {
+      "result": "fullerene_motif",
+      "description": "Pentagon surrounded by hexagons = the C60 building rule.",
+      "circuit": "The pentagon CONCENTRATES (5-fold frustration). The hexagons DISTRIBUTE (6-fold, tiles plane). The combination creates a closed surface where concentration points (pentagons) are distributed uniformly by hexagons. This is the ELECTRON TRAP circuit."
+    }
+  },
+  "face_usage": {
+    "point": [
+      "linear"
+    ],
+    "tri": [
+      "triangle",
+      "tetrahedron",
+      "trigonal_bipyramid",
+      "square_pyramid",
+      "octahedron",
+      "trigonal_prism",
+      "square_antiprism",
+      "pentagonal_bipyramid",
+      "icosahedron",
+      "cuboctahedron",
+      "trigonal_prism_generic",
+      "truncated_tetrahedron",
+      "stellated_octahedron"
+    ],
+    "sq": [
+      "square_planar",
+      "square_pyramid",
+      "trigonal_prism",
+      "cube",
+      "square_antiprism",
+      "cuboctahedron",
+      "trigonal_prism_generic",
+      "square_prism",
+      "pentagonal_prism",
+      "hexagonal_prism",
+      "heptagonal_prism",
+      "truncated_octahedron"
+    ],
+    "pent": [
+      "dodecahedron",
+      "pentagonal_prism",
+      "fullerene_c60"
+    ],
+    "hex": [
+      "hexagonal_prism",
+      "truncated_tetrahedron",
+      "truncated_octahedron",
+      "fullerene_c60"
+    ],
+    "hept": [
+      "heptagonal_prism"
+    ]
+  }
+}

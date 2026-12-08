@@ -1,0 +1,150 @@
+{
+  "test": "Q",
+  "date": "2026-05-10",
+  "config": {
+    "shape": "bicone",
+    "grid": [
+      128,
+      128,
+      128
+    ],
+    "R_cells": 29,
+    "steps": 3000,
+    "drive_freq_hz": 1125000000.0,
+    "duty_cycle": 0.9
+  },
+  "results": [
+    {
+      "label": "duty_cycled_d0.10",
+      "wall_time_s": 202.94911230448633,
+      "cavity_unique_peaks": 76,
+      "source_unique_peaks": 8,
+      "amplification_ratio": 9.5,
+      "source_top_peaks": [
+        {
+          "freq_hz": 1221501395.9714394,
+          "amp": 316.0977534755149
+        },
+        {
+          "freq_hz": 2239419225.9476385,
+          "amp": 21.56865149641105
+        },
+        {
+          "freq_hz": 4478838451.895277,
+          "amp": 19.03639460077007
+        },
+        {
+          "freq_hz": 3460920621.919078,
+          "amp": 18.54348882811234
+        },
+        {
+          "freq_hz": 5700339847.866716,
+          "amp": 15.750325121751803
+        },
+        {
+          "freq_hz": 6718257677.8429165,
+          "amp": 14.908312282704618
+        },
+        {
+          "freq_hz": 7939759073.814356,
+          "amp": 12.06180241287803
+        },
+        {
+          "freq_hz": 8957676903.790554,
+          "amp": 10.476230180163249
+        }
+      ],
+      "drive_kwargs": {
+        "decoh": 0.1,
+        "duty": 0.9,
+        "freq_hz": 1125000000.0
+      }
+    },
+    {
+      "label": "white_noise",
+      "wall_time_s": 215.14066993352026,
+      "cavity_unique_peaks": 81,
+      "source_unique_peaks": 20,
+      "amplification_ratio": 4.05,
+      "source_top_peaks": [
+        {
+          "freq_hz": 82247760662.07692,
+          "amp": 77.07487692291303
+        },
+        {
+          "freq_hz": 80415508568.11975,
+          "amp": 57.276034500829205
+        },
+        {
+          "freq_hz": 12011430393.719152,
+          "amp": 55.4421551801775
+        },
+        {
+          "freq_hz": 78583256474.1626,
+          "amp": 53.18636856888519
+        },
+        {
+          "freq_hz": 23208526523.457348,
+          "amp": 52.92769969105151
+        },
+        {
+          "freq_hz": 66368242514.448204,
+          "amp": 51.49556060445942
+        },
+        {
+          "freq_hz": 38884461105.09082,
+          "amp": 50.796789131969064
+        },
+        {
+          "freq_hz": 1221501395.9714394,
+          "amp": 50.61880123985592
+        },
+        {
+          "freq_hz": 11197096129.738194,
+          "amp": 48.62843592130021
+        },
+        {
+          "freq_hz": 42548965293.005135,
+          "amp": 48.45326901869341
+        }
+      ],
+      "drive_kwargs": {
+        "sigma": 1.0
+      }
+    },
+    {
+      "label": "sine_CW",
+      "wall_time_s": 215.2252407381311,
+      "cavity_unique_peaks": 40,
+      "source_unique_peaks": 1,
+      "amplification_ratio": 40.0,
+      "source_top_peaks": [
+        {
+          "freq_hz": 1221501395.9714394,
+          "amp": 323.6366039819667
+        }
+      ],
+      "drive_kwargs": {
+        "freq_hz": 1125000000.0
+      }
+    },
+    {
+      "label": "gaussian_pulse",
+      "wall_time_s": 225.2340663727373,
+      "cavity_unique_peaks": 5,
+      "source_unique_peaks": 1,
+      "amplification_ratio": 5.0,
+      "source_top_peaks": [
+        {
+          "freq_hz": 1221501395.9714394,
+          "amp": 22.975758671481838
+        }
+      ],
+      "drive_kwargs": {
+        "f_center_hz": 1125000000.0
+      }
+    }
+  ],
+  "intrinsic_modes_estimate": 81,
+  "verdict": "AMPLIFICATION CLAIM SUPPORTED \u2014 cavity provides \u22655\u00d7 modal amplification across all structured drives (5.0\u201340.0\u00d7)"
+}

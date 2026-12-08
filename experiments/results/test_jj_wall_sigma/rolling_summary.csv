@@ -1,0 +1,1 @@
+timestamp,config_id,sigma,wall_thickness_m,f_A_ghz,f_B_ghz,decoh_A,decoh_B,steps_used,cos_joint_vs_r1,magnitude_ratio,n_joint_peaks,boundary_vertex_leakage_score,novel_total_power,max_vertex_A,localization_A,elapsed_s,diverged

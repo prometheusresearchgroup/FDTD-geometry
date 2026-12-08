@@ -1,0 +1,15 @@
+{
+  "config_id": "smoke_octa_octa_aperture4_decohA10_decohB30",
+  "shape_A": "octahedron",
+  "shape_B": "octahedron",
+  "topology": "aperture",
+  "coupling_val": 4,
+  "f_A_hz": 1125000000.0,
+  "decoh_A": 0.1,
+  "f_B_hz": 1125000000.0,
+  "decoh_B": 0.3,
+  "nx": 128,
+  "steps_used": 5555,
+  "elapsed_total_s": 463.5691566467285,
+  "run_timestamp": "2026-05-11T21:06:04"
+}

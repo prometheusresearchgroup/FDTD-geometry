@@ -1,0 +1,2642 @@
+{
+  "date": "2026-05-09",
+  "total_files_processed": 48699,
+  "shapes_count": 92,
+  "shapes": [
+    {
+      "shape": "600cell",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 644.5,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        644.5,
+        644.1,
+        595.4
+      ],
+      "concentration_p95": 440.1,
+      "concentration_median": 225.8,
+      "max_anisotropy": 2.562,
+      "max_aniso_at_freq": 5.118,
+      "max_peak_count": 1147,
+      "max_peaks_at_freq": 5.9442,
+      "max_total_energy": 5447.371582
+    },
+    {
+      "shape": "dodecahedron",
+      "n_files": 147,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 454.4,
+      "max_conc_at_freq": 6.218,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        454.4,
+        424.1,
+        404.7
+      ],
+      "concentration_p95": 258.5,
+      "concentration_median": 145.0,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 981,
+      "max_peaks_at_freq": 5.5856,
+      "max_total_energy": 7731.552734
+    },
+    {
+      "shape": "fullerene_c60",
+      "n_files": 84,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 400.1,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        400.1,
+        390.5,
+        382.7
+      ],
+      "concentration_p95": 327.9,
+      "concentration_median": 174.0,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 1094,
+      "max_peaks_at_freq": 6.2992,
+      "max_total_energy": 3620.558594
+    },
+    {
+      "shape": "24cell",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 382.9,
+      "max_conc_at_freq": 5.8852,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        382.9,
+        373.7,
+        358.5
+      ],
+      "concentration_p95": 208.0,
+      "concentration_median": 126.6,
+      "max_anisotropy": 2.9157,
+      "max_aniso_at_freq": 5.5745,
+      "max_peak_count": 946,
+      "max_peaks_at_freq": 6.2445,
+      "max_total_energy": 3928.344238
+    },
+    {
+      "shape": "prism_13fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 354.7,
+      "max_conc_at_freq": 6.0981,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        354.7,
+        345.8,
+        313.0
+      ],
+      "concentration_p95": 313.0,
+      "concentration_median": 146.4,
+      "max_anisotropy": 5.6609,
+      "max_aniso_at_freq": 5.177,
+      "max_peak_count": 949,
+      "max_peaks_at_freq": 6.3909,
+      "max_total_energy": 4341.15625
+    },
+    {
+      "shape": "antiprism_8fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 336.1,
+      "max_conc_at_freq": 6.5428,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        336.1,
+        303.5,
+        245.9
+      ],
+      "concentration_p95": 223.3,
+      "concentration_median": 108.8,
+      "max_anisotropy": 4.8232,
+      "max_aniso_at_freq": 5.3248,
+      "max_peak_count": 1108,
+      "max_peaks_at_freq": 5.5124,
+      "max_total_energy": 4579.984863
+    },
+    {
+      "shape": "120cell",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 329.5,
+      "max_conc_at_freq": 5.7672,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        329.5,
+        325.4,
+        323.3
+      ],
+      "concentration_p95": 286.7,
+      "concentration_median": 184.3,
+      "max_anisotropy": 2.2288,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 1200,
+      "max_peaks_at_freq": 5.7672,
+      "max_total_energy": 4714.64209
+    },
+    {
+      "shape": "antiprism_12fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 322.0,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        322.0,
+        311.5,
+        308.1
+      ],
+      "concentration_p95": 215.3,
+      "concentration_median": 115.4,
+      "max_anisotropy": 4.1697,
+      "max_aniso_at_freq": 5.2196,
+      "max_peak_count": 1147,
+      "max_peaks_at_freq": 6.4362,
+      "max_total_energy": 5287.382812
+    },
+    {
+      "shape": "antiprism_13fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 317.5,
+      "max_conc_at_freq": 5.5311,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        317.5,
+        309.1,
+        281.8
+      ],
+      "concentration_p95": 281.8,
+      "concentration_median": 166.8,
+      "max_anisotropy": 4.3034,
+      "max_aniso_at_freq": 5.1464,
+      "max_peak_count": 964,
+      "max_peaks_at_freq": 6.1713,
+      "max_total_energy": 4464.668945
+    },
+    {
+      "shape": "cuboctahedron_ico",
+      "n_files": 2520,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 306.3,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        306.3,
+        305.3,
+        299.2
+      ],
+      "concentration_p95": 219.5,
+      "concentration_median": 130.8,
+      "max_anisotropy": 3.0549,
+      "max_aniso_at_freq": 5.5745,
+      "max_peak_count": 1076,
+      "max_peaks_at_freq": 5.1464,
+      "max_total_energy": 5284.595703
+    },
+    {
+      "shape": "prism_12fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 305.9,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        305.9,
+        292.6,
+        280.5
+      ],
+      "concentration_p95": 207.5,
+      "concentration_median": 116.3,
+      "max_anisotropy": 5.2851,
+      "max_aniso_at_freq": 5.3248,
+      "max_peak_count": 1125,
+      "max_peaks_at_freq": 5.812,
+      "max_total_energy": 5877.097168
+    },
+    {
+      "shape": "truncated_octahedron",
+      "n_files": 147,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 297.8,
+      "max_conc_at_freq": 5.7672,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        297.8,
+        291.6,
+        283.6
+      ],
+      "concentration_p95": 258.2,
+      "concentration_median": 110.4,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 1138,
+      "max_peaks_at_freq": 6.2445,
+      "max_total_energy": 6087.232422
+    },
+    {
+      "shape": "prism_11fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 285.9,
+      "max_conc_at_freq": 6.5319,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        285.9,
+        285.6,
+        245.6
+      ],
+      "concentration_p95": 203.4,
+      "concentration_median": 120.3,
+      "max_anisotropy": 5.8411,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 1118,
+      "max_peaks_at_freq": 5.7672,
+      "max_total_energy": 5880.935547
+    },
+    {
+      "shape": "dipyramid_12fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 285.7,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        285.7,
+        285.7,
+        285.7
+      ],
+      "concentration_p95": 228.0,
+      "concentration_median": 117.3,
+      "max_anisotropy": 5.8224,
+      "max_aniso_at_freq": 6.2447,
+      "max_peak_count": 1207,
+      "max_peaks_at_freq": 5.236,
+      "max_total_energy": 4264.725586
+    },
+    {
+      "shape": "prism_7fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 282.9,
+      "max_conc_at_freq": 6.1802,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        282.9,
+        274.6,
+        249.3
+      ],
+      "concentration_p95": 182.9,
+      "concentration_median": 100.7,
+      "max_anisotropy": 4.0326,
+      "max_aniso_at_freq": 5.366,
+      "max_peak_count": 1028,
+      "max_peaks_at_freq": 5.8617,
+      "max_total_energy": 4634.908203
+    },
+    {
+      "shape": "dipyramid_9fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 282.0,
+      "max_conc_at_freq": 6.9149,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        282.0,
+        282.0,
+        282.0
+      ],
+      "concentration_p95": 219.5,
+      "concentration_median": 112.2,
+      "max_anisotropy": 4.2822,
+      "max_aniso_at_freq": 5.6702,
+      "max_peak_count": 1168,
+      "max_peaks_at_freq": 5.7321,
+      "max_total_energy": 4586.529297
+    },
+    {
+      "shape": "bicone",
+      "n_files": 1323,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 277.8,
+      "max_conc_at_freq": 5.0,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        277.8,
+        277.8,
+        248.3
+      ],
+      "concentration_p95": 199.5,
+      "concentration_median": 75.2,
+      "max_anisotropy": 20.6486,
+      "max_aniso_at_freq": 5.0732,
+      "max_peak_count": 1140,
+      "max_peaks_at_freq": 5.7308,
+      "max_total_energy": 21414.394531
+    },
+    {
+      "shape": "antiprism_9fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 275.6,
+      "max_conc_at_freq": 6.2445,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        275.6,
+        273.3,
+        272.8
+      ],
+      "concentration_p95": 199.6,
+      "concentration_median": 114.0,
+      "max_anisotropy": 4.5815,
+      "max_aniso_at_freq": 5.2928,
+      "max_peak_count": 1122,
+      "max_peaks_at_freq": 5.0,
+      "max_total_energy": 5144.655273
+    },
+    {
+      "shape": "prism_9fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 273.3,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        273.3,
+        264.6,
+        260.5
+      ],
+      "concentration_p95": 207.5,
+      "concentration_median": 104.5,
+      "max_anisotropy": 5.3297,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 1089,
+      "max_peaks_at_freq": 5.7321,
+      "max_total_energy": 5014.250488
+    },
+    {
+      "shape": "dipyramid_11fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 267.3,
+      "max_conc_at_freq": 5.9744,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        267.3,
+        267.3,
+        267.3
+      ],
+      "concentration_p95": 237.6,
+      "concentration_median": 121.2,
+      "max_anisotropy": 4.9064,
+      "max_aniso_at_freq": 5.6702,
+      "max_peak_count": 1199,
+      "max_peaks_at_freq": 5.2928,
+      "max_total_energy": 4391.296875
+    },
+    {
+      "shape": "antiprism_10fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 262.7,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        262.7,
+        258.8,
+        249.5
+      ],
+      "concentration_p95": 217.3,
+      "concentration_median": 114.1,
+      "max_anisotropy": 4.7208,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 1135,
+      "max_peaks_at_freq": 5.177,
+      "max_total_energy": 5443.915039
+    },
+    {
+      "shape": "antiprism_11fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 262.3,
+      "max_conc_at_freq": 6.624,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        262.3,
+        259.3,
+        249.1
+      ],
+      "concentration_p95": 201.7,
+      "concentration_median": 116.0,
+      "max_anisotropy": 5.5275,
+      "max_aniso_at_freq": 5.3541,
+      "max_peak_count": 1141,
+      "max_peaks_at_freq": 5.4787,
+      "max_total_energy": 5184.005859
+    },
+    {
+      "shape": "icosahedron",
+      "n_files": 63,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 259.5,
+      "max_conc_at_freq": 5.7083,
+      "max_conc_dim": "2D",
+      "concentration_top3": [
+        259.5,
+        243.5,
+        237.9
+      ],
+      "concentration_p95": 215.1,
+      "concentration_median": 104.6,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 473,
+      "max_peaks_at_freq": 5.2951,
+      "max_total_energy": 12026.075195
+    },
+    {
+      "shape": "prism_10fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 256.6,
+      "max_conc_at_freq": 6.2445,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        256.6,
+        243.2,
+        235.5
+      ],
+      "concentration_p95": 203.5,
+      "concentration_median": 112.5,
+      "max_anisotropy": 4.7544,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 1103,
+      "max_peaks_at_freq": 6.149,
+      "max_total_energy": 5825.232422
+    },
+    {
+      "shape": "prism_8fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 255.4,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        255.4,
+        253.3,
+        246.9
+      ],
+      "concentration_p95": 218.2,
+      "concentration_median": 104.7,
+      "max_anisotropy": 4.3632,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 1063,
+      "max_peaks_at_freq": 5.1464,
+      "max_total_energy": 4825.963867
+    },
+    {
+      "shape": "dipyramid_8fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 248.3,
+      "max_conc_at_freq": 5.4131,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        248.3,
+        248.3,
+        248.3
+      ],
+      "concentration_p95": 221.1,
+      "concentration_median": 96.6,
+      "max_anisotropy": 5.4082,
+      "max_aniso_at_freq": 5.0,
+      "max_peak_count": 1140,
+      "max_peaks_at_freq": 6.1713,
+      "max_total_energy": 3706.382812
+    },
+    {
+      "shape": "tesseract",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 244.9,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        244.9,
+        244.9,
+        220.2
+      ],
+      "concentration_p95": 179.4,
+      "concentration_median": 110.5,
+      "max_anisotropy": 1.933,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 718,
+      "max_peaks_at_freq": 5.2928,
+      "max_total_energy": 4230.483398
+    },
+    {
+      "shape": "bicone_asymmetric",
+      "n_files": 840,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 241.8,
+      "max_conc_at_freq": 5.406,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        241.8,
+        241.8,
+        241.8
+      ],
+      "concentration_p95": 197.4,
+      "concentration_median": 66.3,
+      "max_anisotropy": 9.2602,
+      "max_aniso_at_freq": 5.1464,
+      "max_peak_count": 1140,
+      "max_peaks_at_freq": 5.3248,
+      "max_total_energy": 8693.873047
+    },
+    {
+      "shape": "antiprism_7fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 231.0,
+      "max_conc_at_freq": 6.218,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        231.0,
+        227.8,
+        224.2
+      ],
+      "concentration_p95": 191.5,
+      "concentration_median": 115.2,
+      "max_anisotropy": 3.6766,
+      "max_aniso_at_freq": 5.3248,
+      "max_peak_count": 1084,
+      "max_peaks_at_freq": 5.766,
+      "max_total_energy": 5609.658203
+    },
+    {
+      "shape": "heptagonal_prism",
+      "n_files": 840,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 229.7,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        229.7,
+        227.3,
+        226.8
+      ],
+      "concentration_p95": 198.3,
+      "concentration_median": 112.6,
+      "max_anisotropy": 2.3286,
+      "max_aniso_at_freq": 5.6702,
+      "max_peak_count": 945,
+      "max_peaks_at_freq": 5.0,
+      "max_total_energy": 5898.699219
+    },
+    {
+      "shape": "dipyramid_10fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 228.2,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        228.2,
+        228.2,
+        228.2
+      ],
+      "concentration_p95": 209.2,
+      "concentration_median": 129.3,
+      "max_anisotropy": 4.8391,
+      "max_aniso_at_freq": 5.6702,
+      "max_peak_count": 1182,
+      "max_peaks_at_freq": 5.0,
+      "max_total_energy": 3822.677246
+    },
+    {
+      "shape": "pentagonal_antiprism",
+      "n_files": 1680,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 226.1,
+      "max_conc_at_freq": 6.9149,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        226.1,
+        222.0,
+        206.8
+      ],
+      "concentration_p95": 159.3,
+      "concentration_median": 91.1,
+      "max_anisotropy": 3.9565,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 1049,
+      "max_peaks_at_freq": 5.9517,
+      "max_total_energy": 5819.068359
+    },
+    {
+      "shape": "cuboctahedron",
+      "n_files": 63,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 224.8,
+      "max_conc_at_freq": 5.6667,
+      "max_conc_dim": "2D",
+      "concentration_top3": [
+        224.8,
+        212.4,
+        212.4
+      ],
+      "concentration_p95": 210.2,
+      "concentration_median": 75.7,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 397,
+      "max_peaks_at_freq": 5.5417,
+      "max_total_energy": 3742.384033
+    },
+    {
+      "shape": "antiprism_6fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 220.5,
+      "max_conc_at_freq": 6.1212,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        220.5,
+        207.3,
+        206.4
+      ],
+      "concentration_p95": 173.0,
+      "concentration_median": 105.6,
+      "max_anisotropy": 3.2399,
+      "max_aniso_at_freq": 5.5745,
+      "max_peak_count": 1050,
+      "max_peaks_at_freq": 6.3177,
+      "max_total_energy": 5960.770996
+    },
+    {
+      "shape": "prism_6fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 214.2,
+      "max_conc_at_freq": 5.5901,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        214.2,
+        213.1,
+        207.7
+      ],
+      "concentration_p95": 159.7,
+      "concentration_median": 87.7,
+      "max_anisotropy": 3.8257,
+      "max_aniso_at_freq": 5.383,
+      "max_peak_count": 976,
+      "max_peaks_at_freq": 5.6589,
+      "max_total_energy": 4262.291992
+    },
+    {
+      "shape": "helix_18",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 213.6,
+      "max_conc_at_freq": 6.5428,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        213.6,
+        212.3,
+        211.4
+      ],
+      "concentration_p95": 195.7,
+      "concentration_median": 128.5,
+      "max_anisotropy": 0.6935,
+      "max_aniso_at_freq": 5.0,
+      "max_peak_count": 1153,
+      "max_peaks_at_freq": 5.4721,
+      "max_total_energy": 4259.260742
+    },
+    {
+      "shape": "pentagonal_bipyramid",
+      "n_files": 1743,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 210.6,
+      "max_conc_at_freq": 5.2872,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        210.6,
+        210.6,
+        210.6
+      ],
+      "concentration_p95": 157.0,
+      "concentration_median": 79.0,
+      "max_anisotropy": 6.3203,
+      "max_aniso_at_freq": 5.4392,
+      "max_peak_count": 957,
+      "max_peaks_at_freq": 5.9442,
+      "max_total_energy": 6018.262695
+    },
+    {
+      "shape": "dipyramid_5fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 210.6,
+      "max_conc_at_freq": 5.2872,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        210.6,
+        210.6,
+        210.6
+      ],
+      "concentration_p95": 178.4,
+      "concentration_median": 96.3,
+      "max_anisotropy": 3.0522,
+      "max_aniso_at_freq": 5.0732,
+      "max_peak_count": 957,
+      "max_peaks_at_freq": 5.7321,
+      "max_total_energy": 4628.750488
+    },
+    {
+      "shape": "star_11fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 210.3,
+      "max_conc_at_freq": 5.7081,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        210.3,
+        201.2,
+        184.1
+      ],
+      "concentration_p95": 184.1,
+      "concentration_median": 89.0,
+      "max_anisotropy": 1.9061,
+      "max_aniso_at_freq": 5.1464,
+      "max_peak_count": 833,
+      "max_peaks_at_freq": 5.7321,
+      "max_total_energy": 5365.569336
+    },
+    {
+      "shape": "cube_antiprism",
+      "n_files": 2352,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 210.0,
+      "max_conc_at_freq": 5.0957,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        210.0,
+        202.6,
+        195.9
+      ],
+      "concentration_p95": 137.6,
+      "concentration_median": 79.1,
+      "max_anisotropy": 4.2484,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 956,
+      "max_peaks_at_freq": 6.3804,
+      "max_total_energy": 5097.897949
+    },
+    {
+      "shape": "octahedron",
+      "n_files": 2163,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 208.3,
+      "max_conc_at_freq": 6.3909,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        208.3,
+        195.2,
+        195.2
+      ],
+      "concentration_p95": 158.3,
+      "concentration_median": 64.0,
+      "max_anisotropy": 6.2814,
+      "max_aniso_at_freq": 5.118,
+      "max_peak_count": 807,
+      "max_peaks_at_freq": 5.2436,
+      "max_total_energy": 8700.224609
+    },
+    {
+      "shape": "16cell",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 208.3,
+      "max_conc_at_freq": 6.3909,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        208.3,
+        195.2,
+        195.2
+      ],
+      "concentration_p95": 158.7,
+      "concentration_median": 81.2,
+      "max_anisotropy": 3.0353,
+      "max_aniso_at_freq": 5.4721,
+      "max_peak_count": 808,
+      "max_peaks_at_freq": 6.4641,
+      "max_total_energy": 6185.625488
+    },
+    {
+      "shape": "dipyramid_4fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 208.3,
+      "max_conc_at_freq": 6.3909,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        208.3,
+        208.3,
+        208.3
+      ],
+      "concentration_p95": 164.3,
+      "concentration_median": 83.4,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 807,
+      "max_peaks_at_freq": 5.8053,
+      "max_total_energy": 5151.293945
+    },
+    {
+      "shape": "pentagrammic_star",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 205.0,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        205.0,
+        203.7,
+        202.4
+      ],
+      "concentration_p95": 146.1,
+      "concentration_median": 85.5,
+      "max_anisotropy": 2.23,
+      "max_aniso_at_freq": 5.1464,
+      "max_peak_count": 978,
+      "max_peaks_at_freq": 5.6491,
+      "max_total_energy": 5372.724609
+    },
+    {
+      "shape": "stellated_octahedron",
+      "n_files": 903,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 199.6,
+      "max_conc_at_freq": 6.5428,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        199.6,
+        199.6,
+        199.6
+      ],
+      "concentration_p95": 165.7,
+      "concentration_median": 99.8,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 548,
+      "max_peaks_at_freq": 6.5428,
+      "max_total_energy": 5745.69043
+    },
+    {
+      "shape": "prism_5fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 195.0,
+      "max_conc_at_freq": 6.5428,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        195.0,
+        179.2,
+        176.1
+      ],
+      "concentration_p95": 151.1,
+      "concentration_median": 85.5,
+      "max_anisotropy": 2.5935,
+      "max_aniso_at_freq": 5.366,
+      "max_peak_count": 897,
+      "max_peaks_at_freq": 6.0622,
+      "max_total_energy": 4684.205078
+    },
+    {
+      "shape": "antiprism_3fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 194.5,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        194.5,
+        193.9,
+        186.2
+      ],
+      "concentration_p95": 123.3,
+      "concentration_median": 62.1,
+      "max_anisotropy": 1.9292,
+      "max_aniso_at_freq": 5.4872,
+      "max_peak_count": 733,
+      "max_peaks_at_freq": 6.0622,
+      "max_total_energy": 5110.005859
+    },
+    {
+      "shape": "star_13fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 194.5,
+      "max_conc_at_freq": 5.7081,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        194.5,
+        191.1,
+        190.8
+      ],
+      "concentration_p95": 190.8,
+      "concentration_median": 95.3,
+      "max_anisotropy": 2.3495,
+      "max_aniso_at_freq": 5.118,
+      "max_peak_count": 840,
+      "max_peaks_at_freq": 5.6589,
+      "max_total_energy": 5501.086426
+    },
+    {
+      "shape": "antiprism_5fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 190.2,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        190.2,
+        181.7,
+        174.3
+      ],
+      "concentration_p95": 160.9,
+      "concentration_median": 90.8,
+      "max_anisotropy": 2.2632,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 999,
+      "max_peaks_at_freq": 6.0532,
+      "max_total_energy": 4249.370117
+    },
+    {
+      "shape": "antiprism_4fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 188.5,
+      "max_conc_at_freq": 6.0622,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        188.5,
+        176.1,
+        171.0
+      ],
+      "concentration_p95": 149.7,
+      "concentration_median": 84.6,
+      "max_anisotropy": 2.4976,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 913,
+      "max_peaks_at_freq": 5.2872,
+      "max_total_energy": 5305.242676
+    },
+    {
+      "shape": "dipyramid_6fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 186.1,
+      "max_conc_at_freq": 6.0032,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        186.1,
+        186.1,
+        186.1
+      ],
+      "concentration_p95": 170.5,
+      "concentration_median": 98.6,
+      "max_anisotropy": 2.5594,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 1048,
+      "max_peaks_at_freq": 5.0732,
+      "max_total_energy": 4507.477539
+    },
+    {
+      "shape": "dipyramid_7fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 184.6,
+      "max_conc_at_freq": 5.4392,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        184.6,
+        184.6,
+        184.6
+      ],
+      "concentration_p95": 165.6,
+      "concentration_median": 103.0,
+      "max_anisotropy": 4.171,
+      "max_aniso_at_freq": 5.0732,
+      "max_peak_count": 1102,
+      "max_peaks_at_freq": 5.9517,
+      "max_total_energy": 5042.396973
+    },
+    {
+      "shape": "helix_13",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 183.7,
+      "max_conc_at_freq": 6.1802,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        183.7,
+        172.6,
+        166.1
+      ],
+      "concentration_p95": 166.1,
+      "concentration_median": 113.7,
+      "max_anisotropy": 0.2537,
+      "max_aniso_at_freq": 5.4721,
+      "max_peak_count": 952,
+      "max_peaks_at_freq": 6.3909,
+      "max_total_energy": 3125.597412
+    },
+    {
+      "shape": "prism_4fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 180.1,
+      "max_conc_at_freq": 5.4872,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        180.1,
+        173.6,
+        169.4
+      ],
+      "concentration_p95": 136.7,
+      "concentration_median": 70.3,
+      "max_anisotropy": 2.2941,
+      "max_aniso_at_freq": 5.0732,
+      "max_peak_count": 757,
+      "max_peaks_at_freq": 6.1368,
+      "max_total_energy": 3767.825684
+    },
+    {
+      "shape": "truncated_tetrahedron",
+      "n_files": 84,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 178.5,
+      "max_conc_at_freq": 6.2445,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        178.5,
+        167.6,
+        167.6
+      ],
+      "concentration_p95": 167.6,
+      "concentration_median": 96.3,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 673,
+      "max_peaks_at_freq": 6.3909,
+      "max_total_energy": 4569.051758
+    },
+    {
+      "shape": "dipyramid_13fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 177.8,
+      "max_conc_at_freq": 6.0622,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        177.8,
+        163.4,
+        158.2
+      ],
+      "concentration_p95": 158.2,
+      "concentration_median": 80.4,
+      "max_anisotropy": 5.2803,
+      "max_aniso_at_freq": 5.5124,
+      "max_peak_count": 541,
+      "max_peaks_at_freq": 5.6491,
+      "max_total_energy": 6370.144531
+    },
+    {
+      "shape": "helix_12",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 176.5,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        176.5,
+        173.3,
+        172.3
+      ],
+      "concentration_p95": 162.1,
+      "concentration_median": 102.8,
+      "max_anisotropy": 0.5067,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 1044,
+      "max_peaks_at_freq": 6.0981,
+      "max_total_energy": 3490.126221
+    },
+    {
+      "shape": "helix_11",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 165.3,
+      "max_conc_at_freq": 6.4641,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        165.3,
+        152.6,
+        150.0
+      ],
+      "concentration_p95": 150.0,
+      "concentration_median": 102.5,
+      "max_anisotropy": 0.3346,
+      "max_aniso_at_freq": 5.8053,
+      "max_peak_count": 877,
+      "max_peaks_at_freq": 5.366,
+      "max_total_energy": 3862.946777
+    },
+    {
+      "shape": "star_9fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 161.7,
+      "max_conc_at_freq": 5.7672,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        161.7,
+        158.5,
+        149.1
+      ],
+      "concentration_p95": 149.1,
+      "concentration_median": 80.2,
+      "max_anisotropy": 1.6444,
+      "max_aniso_at_freq": 5.177,
+      "max_peak_count": 817,
+      "max_peaks_at_freq": 6.0032,
+      "max_total_energy": 4456.050781
+    },
+    {
+      "shape": "trigonal_prism",
+      "n_files": 1071,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 158.2,
+      "max_conc_at_freq": 6.9149,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        158.2,
+        148.7,
+        144.7
+      ],
+      "concentration_p95": 109.4,
+      "concentration_median": 62.4,
+      "max_anisotropy": 2.4118,
+      "max_aniso_at_freq": 5.0833,
+      "max_peak_count": 586,
+      "max_peaks_at_freq": 5.2196,
+      "max_total_energy": 5566.301758
+    },
+    {
+      "shape": "helix_10",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 157.4,
+      "max_conc_at_freq": 6.624,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        157.4,
+        152.8,
+        152.7
+      ],
+      "concentration_p95": 140.6,
+      "concentration_median": 91.5,
+      "max_anisotropy": 0.544,
+      "max_aniso_at_freq": 5.4787,
+      "max_peak_count": 932,
+      "max_peaks_at_freq": 5.3541,
+      "max_total_energy": 3364.491211
+    },
+    {
+      "shape": "torus_14",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 156.8,
+      "max_conc_at_freq": 6.1212,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        156.8,
+        151.0,
+        150.0
+      ],
+      "concentration_p95": 122.5,
+      "concentration_median": 60.4,
+      "max_anisotropy": 6.6979,
+      "max_aniso_at_freq": 5.1915,
+      "max_peak_count": 819,
+      "max_peaks_at_freq": 5.2928,
+      "max_total_energy": 5516.024414
+    },
+    {
+      "shape": "bicapped_square_antiprism",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 154.1,
+      "max_conc_at_freq": 5.4131,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        154.1,
+        150.8,
+        145.9
+      ],
+      "concentration_p95": 145.9,
+      "concentration_median": 103.6,
+      "max_anisotropy": 1.8614,
+      "max_aniso_at_freq": 5.5311,
+      "max_peak_count": 696,
+      "max_peaks_at_freq": 5.0,
+      "max_total_energy": 4083.181641
+    },
+    {
+      "shape": "helix_9",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 143.8,
+      "max_conc_at_freq": 6.2445,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        143.8,
+        132.5,
+        131.3
+      ],
+      "concentration_p95": 131.3,
+      "concentration_median": 82.0,
+      "max_anisotropy": 0.6826,
+      "max_aniso_at_freq": 5.177,
+      "max_peak_count": 744,
+      "max_peaks_at_freq": 5.4131,
+      "max_total_energy": 2791.735352
+    },
+    {
+      "shape": "helix_8",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 141.0,
+      "max_conc_at_freq": 6.1212,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        141.0,
+        131.6,
+        130.7
+      ],
+      "concentration_p95": 119.6,
+      "concentration_median": 76.8,
+      "max_anisotropy": 0.8471,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 857,
+      "max_peaks_at_freq": 5.2951,
+      "max_total_energy": 3746.385742
+    },
+    {
+      "shape": "trigonal_pyramidal",
+      "n_files": 1680,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 140.7,
+      "max_conc_at_freq": 6.5319,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        140.7,
+        140.4,
+        122.1
+      ],
+      "concentration_p95": 93.1,
+      "concentration_median": 33.2,
+      "max_anisotropy": 15.0954,
+      "max_aniso_at_freq": 5.5901,
+      "max_peak_count": 207,
+      "max_peaks_at_freq": 5.177,
+      "max_total_energy": 37958.976562
+    },
+    {
+      "shape": "torus_8",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 139.3,
+      "max_conc_at_freq": 6.3909,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        139.3,
+        132.6,
+        125.4
+      ],
+      "concentration_p95": 91.5,
+      "concentration_median": 47.2,
+      "max_anisotropy": 3.5809,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 819,
+      "max_peaks_at_freq": 6.3177,
+      "max_total_energy": 4725.117188
+    },
+    {
+      "shape": "torus_10",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 137.4,
+      "max_conc_at_freq": 6.9149,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        137.4,
+        135.1,
+        130.5
+      ],
+      "concentration_p95": 114.4,
+      "concentration_median": 56.3,
+      "max_anisotropy": 1.781,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 780,
+      "max_peaks_at_freq": 5.0,
+      "max_total_energy": 4653.03418
+    },
+    {
+      "shape": "torus_12",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 136.9,
+      "max_conc_at_freq": 6.8192,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        136.9,
+        132.8,
+        128.9
+      ],
+      "concentration_p95": 113.3,
+      "concentration_median": 60.9,
+      "max_anisotropy": 4.1853,
+      "max_aniso_at_freq": 5.236,
+      "max_peak_count": 819,
+      "max_peaks_at_freq": 5.4721,
+      "max_total_energy": 5745.675781
+    },
+    {
+      "shape": "cube",
+      "n_files": 63,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 135.5,
+      "max_conc_at_freq": 5.9442,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        135.5,
+        125.1,
+        117.9
+      ],
+      "concentration_p95": 114.5,
+      "concentration_median": 65.4,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 260,
+      "max_peaks_at_freq": 6.0249,
+      "max_total_energy": 5745.69043
+    },
+    {
+      "shape": "capped_octahedron",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 135.2,
+      "max_conc_at_freq": 6.3909,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        135.2,
+        129.2,
+        123.7
+      ],
+      "concentration_p95": 123.7,
+      "concentration_median": 77.4,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 813,
+      "max_peaks_at_freq": 6.0622,
+      "max_total_energy": 4101.809082
+    },
+    {
+      "shape": "star_7fold",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 123.2,
+      "max_conc_at_freq": 5.8262,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        123.2,
+        101.9,
+        99.5
+      ],
+      "concentration_p95": 99.5,
+      "concentration_median": 61.6,
+      "max_anisotropy": 1.8582,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 789,
+      "max_peaks_at_freq": 6.0981,
+      "max_total_energy": 3783.131836
+    },
+    {
+      "shape": "square_pyramid",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 110.9,
+      "max_conc_at_freq": 5.7672,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        110.9,
+        108.9,
+        108.9
+      ],
+      "concentration_p95": 108.9,
+      "concentration_median": 68.5,
+      "max_anisotropy": 2.1674,
+      "max_aniso_at_freq": 5.5856,
+      "max_peak_count": 807,
+      "max_peaks_at_freq": 5.8785,
+      "max_total_energy": 968.208618
+    },
+    {
+      "shape": "tricapped_trigonal_prism",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 109.1,
+      "max_conc_at_freq": 5.9442,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        109.1,
+        98.0,
+        95.9
+      ],
+      "concentration_p95": 95.9,
+      "concentration_median": 66.8,
+      "max_anisotropy": 1.6965,
+      "max_aniso_at_freq": 5.0,
+      "max_peak_count": 554,
+      "max_peaks_at_freq": 6.1802,
+      "max_total_energy": 5148.904297
+    },
+    {
+      "shape": "helix_7",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 107.6,
+      "max_conc_at_freq": 6.0622,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        107.6,
+        101.5,
+        100.2
+      ],
+      "concentration_p95": 100.2,
+      "concentration_median": 61.7,
+      "max_anisotropy": 0.4068,
+      "max_aniso_at_freq": 5.177,
+      "max_peak_count": 576,
+      "max_peaks_at_freq": 5.059,
+      "max_total_energy": 3842.112793
+    },
+    {
+      "shape": "hexagonal_prism",
+      "n_files": 63,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 106.6,
+      "max_conc_at_freq": 6.1713,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        106.6,
+        105.6,
+        98.5
+      ],
+      "concentration_p95": 88.5,
+      "concentration_median": 41.2,
+      "max_anisotropy": 2.7778,
+      "max_aniso_at_freq": 5.3541,
+      "max_peak_count": 416,
+      "max_peaks_at_freq": 6.3909,
+      "max_total_energy": 5542.28418
+    },
+    {
+      "shape": "dipyramid_3fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 106.1,
+      "max_conc_at_freq": 5.118,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        106.1,
+        106.1,
+        106.1
+      ],
+      "concentration_p95": 96.0,
+      "concentration_median": 57.7,
+      "max_anisotropy": 4.3271,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 527,
+      "max_peaks_at_freq": 6.8192,
+      "max_total_energy": 7290.672852
+    },
+    {
+      "shape": "trigonal_bipyramid",
+      "n_files": 1260,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 106.1,
+      "max_conc_at_freq": 5.118,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        106.1,
+        100.7,
+        100.7
+      ],
+      "concentration_p95": 90.6,
+      "concentration_median": 45.2,
+      "max_anisotropy": 11.7236,
+      "max_aniso_at_freq": 5.059,
+      "max_peak_count": 527,
+      "max_peaks_at_freq": 5.4787,
+      "max_total_energy": 9707.916016
+    },
+    {
+      "shape": "prism_3fold",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 106.1,
+      "max_conc_at_freq": 6.1212,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        106.1,
+        103.7,
+        103.5
+      ],
+      "concentration_p95": 95.9,
+      "concentration_median": 45.4,
+      "max_anisotropy": 2.9601,
+      "max_aniso_at_freq": 5.2872,
+      "max_peak_count": 492,
+      "max_peaks_at_freq": 6.3804,
+      "max_total_energy": 5237.890625
+    },
+    {
+      "shape": "torus_7",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 103.6,
+      "max_conc_at_freq": 6.9149,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        103.6,
+        98.1,
+        93.4
+      ],
+      "concentration_p95": 83.9,
+      "concentration_median": 41.9,
+      "max_anisotropy": 2.4307,
+      "max_aniso_at_freq": 5.0957,
+      "max_peak_count": 692,
+      "max_peaks_at_freq": 6.0032,
+      "max_total_energy": 4134.47998
+    },
+    {
+      "shape": "5cell",
+      "n_files": 672,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 103.4,
+      "max_conc_at_freq": 5.118,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        103.4,
+        100.6,
+        96.3
+      ],
+      "concentration_p95": 77.1,
+      "concentration_median": 42.8,
+      "max_anisotropy": 4.5903,
+      "max_aniso_at_freq": 5.3248,
+      "max_peak_count": 407,
+      "max_peaks_at_freq": 5.2196,
+      "max_total_energy": 7080.900391
+    },
+    {
+      "shape": "square_antiprism",
+      "n_files": 63,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 101.7,
+      "max_conc_at_freq": 5.7083,
+      "max_conc_dim": "2D",
+      "concentration_top3": [
+        101.7,
+        100.5,
+        88.1
+      ],
+      "concentration_p95": 84.3,
+      "concentration_median": 43.2,
+      "max_anisotropy": 2.2189,
+      "max_aniso_at_freq": 5.0,
+      "max_peak_count": 392,
+      "max_peaks_at_freq": 5.059,
+      "max_total_energy": 5025.686035
+    },
+    {
+      "shape": "tetra_sp3_distorted",
+      "n_files": 2520,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 100.3,
+      "max_conc_at_freq": 6.4362,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        100.3,
+        99.1,
+        97.4
+      ],
+      "concentration_p95": 79.8,
+      "concentration_median": 32.9,
+      "max_anisotropy": 0.0,
+      "max_aniso_at_freq": null,
+      "max_peak_count": 41,
+      "max_peaks_at_freq": 5.177,
+      "max_total_energy": 26198.855469
+    },
+    {
+      "shape": "helix_6",
+      "n_files": 252,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 92.8,
+      "max_conc_at_freq": 6.2445,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        92.8,
+        87.9,
+        86.1
+      ],
+      "concentration_p95": 80.3,
+      "concentration_median": 50.7,
+      "max_anisotropy": 0.9285,
+      "max_aniso_at_freq": 5.3248,
+      "max_peak_count": 593,
+      "max_peaks_at_freq": 5.4787,
+      "max_total_energy": 4007.02002
+    },
+    {
+      "shape": "tetrahedron",
+      "n_files": 1743,
+      "dims_seen": [
+        "2D",
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 82.2,
+      "max_conc_at_freq": 6.624,
+      "max_conc_dim": "5D",
+      "concentration_top3": [
+        82.2,
+        80.8,
+        78.7
+      ],
+      "concentration_p95": 56.3,
+      "concentration_median": 26.5,
+      "max_anisotropy": 13.7644,
+      "max_aniso_at_freq": 5.1464,
+      "max_peak_count": 832,
+      "max_peaks_at_freq": 6.4641,
+      "max_total_energy": 7525.547852
+    },
+    {
+      "shape": "square_planar",
+      "n_files": 1260,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 55.7,
+      "max_conc_at_freq": 6.2447,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        55.7,
+        55.7,
+        55.7
+      ],
+      "concentration_p95": 40.1,
+      "concentration_median": 18.2,
+      "max_anisotropy": 28.789,
+      "max_aniso_at_freq": 5.236,
+      "max_peak_count": 832,
+      "max_peaks_at_freq": 5.5684,
+      "max_total_energy": 15210.887695
+    },
+    {
+      "shape": "bent_linear",
+      "n_files": 5124,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 55.2,
+      "max_conc_at_freq": 5.6589,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        55.2,
+        53.6,
+        53.2
+      ],
+      "concentration_p95": 34.8,
+      "concentration_median": 20.4,
+      "max_anisotropy": 15.2336,
+      "max_aniso_at_freq": 5.2436,
+      "max_peak_count": 156,
+      "max_peaks_at_freq": 6.7234,
+      "max_total_energy": 7579.053223
+    },
+    {
+      "shape": "fused_5_6_junction",
+      "n_files": 1260,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 50.1,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        50.1,
+        50.1,
+        49.2
+      ],
+      "concentration_p95": 36.8,
+      "concentration_median": 21.8,
+      "max_anisotropy": 7.0272,
+      "max_aniso_at_freq": 5.4392,
+      "max_peak_count": 209,
+      "max_peaks_at_freq": 5.0957,
+      "max_total_energy": 8989.829102
+    },
+    {
+      "shape": "angular_triangle",
+      "n_files": 2100,
+      "dims_seen": [
+        "3D",
+        "4D",
+        "5D",
+        "6D"
+      ],
+      "freq_range": [
+        5.0,
+        6.9149
+      ],
+      "max_concentration": 49.5,
+      "max_conc_at_freq": 6.7234,
+      "max_conc_dim": "6D",
+      "concentration_top3": [
+        49.5,
+        49.0,
+        48.0
+      ],
+      "concentration_p95": 37.0,
+      "concentration_median": 21.8,
+      "max_anisotropy": 9.2484,
+      "max_aniso_at_freq": 5.406,
+      "max_peak_count": 209,
+      "max_peaks_at_freq": 5.4721,
+      "max_total_energy": 9347.953125
+    },
+    {
+      "shape": "torus_9",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 28.7,
+      "max_conc_at_freq": 6.3177,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        28.7,
+        23.7,
+        22.6
+      ],
+      "concentration_p95": 22.6,
+      "concentration_median": 14.4,
+      "max_anisotropy": 15.1991,
+      "max_aniso_at_freq": 5.2196,
+      "max_peak_count": 104,
+      "max_peaks_at_freq": 5.2928,
+      "max_total_energy": 7993.362305
+    },
+    {
+      "shape": "torus_11",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 21.2,
+      "max_conc_at_freq": 5.8053,
+      "max_conc_dim": "4D",
+      "concentration_top3": [
+        21.2,
+        20.5,
+        20.0
+      ],
+      "concentration_p95": 20.0,
+      "concentration_median": 14.2,
+      "max_anisotropy": 11.8672,
+      "max_aniso_at_freq": 5.2196,
+      "max_peak_count": 112,
+      "max_peaks_at_freq": 5.177,
+      "max_total_energy": 6824.611816
+    },
+    {
+      "shape": "torus_13",
+      "n_files": 42,
+      "dims_seen": [
+        "3D",
+        "4D"
+      ],
+      "freq_range": [
+        5.0,
+        6.4641
+      ],
+      "max_concentration": 20.0,
+      "max_conc_at_freq": 6.1212,
+      "max_conc_dim": "3D",
+      "concentration_top3": [
+        20.0,
+        18.4,
+        18.0
+      ],
+      "concentration_p95": 18.0,
+      "concentration_median": 14.5,
+      "max_anisotropy": 13.6052,
+      "max_aniso_at_freq": 5.0732,
+      "max_peak_count": 116,
+      "max_peaks_at_freq": 5.366,
+      "max_total_energy": 5821.453125
+    }
+  ]
+}

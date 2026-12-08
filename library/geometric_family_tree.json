@@ -1,0 +1,896 @@
+{
+  "name": "All Geometry",
+  "children": [
+    {
+      "name": "1D \u2014 Linear",
+      "dimension": "1D",
+      "children": [
+        {
+          "name": "Linear (N=2)",
+          "topology": "linear",
+          "N": 2,
+          "descendants": [
+            "triangle",
+            "square_planar"
+          ],
+          "pulsed_concentration": 0,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        }
+      ]
+    },
+    {
+      "name": "2D \u2014 {2,3} Regime",
+      "dimension": "2D",
+      "children": [
+        {
+          "name": "Triangle Family (N=3)",
+          "topology": "triangle",
+          "N": 3,
+          "children": [
+            {
+              "name": "Tetrahedron (N=4)",
+              "topology": "tetrahedron",
+              "N": 4,
+              "properties": {
+                "elements": [
+                  "C (diamond)",
+                  "Si",
+                  "Ge",
+                  "Sn (alpha)",
+                  "SiC"
+                ],
+                "properties": {
+                  "conductivity": "insulator to semiconductor",
+                  "magnetism": "diamagnetic",
+                  "hardness": "extreme (diamond) to moderate",
+                  "brittleness": "brittle",
+                  "optical": "transparent to IR-transparent"
+                },
+                "geometric_note": "4 vertices, maximum separation, single eigenvalue. Rigid, locked, no slip planes."
+              },
+              "children": [
+                {
+                  "name": "Trigonal Bipyramid (N=5)",
+                  "topology": "trigonal_bipyramid",
+                  "N": 5,
+                  "pulsed_concentration": 14.8,
+                  "mismatch_concentration": 24.7,
+                  "mismatch_type": "2D_geom_4D_freq"
+                },
+                {
+                  "name": "Square Pyramid (N=5)",
+                  "topology": "square_pyramid",
+                  "N": 5,
+                  "pulsed_concentration": 0,
+                  "mismatch_concentration": 0,
+                  "mismatch_type": null
+                }
+              ],
+              "pulsed_concentration": 104.3,
+              "mismatch_concentration": 196.0,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "Square Planar (N=4)",
+              "topology": "square_planar",
+              "N": 4,
+              "pulsed_concentration": 104.3,
+              "mismatch_concentration": 196.0,
+              "mismatch_type": "2D_geom_4D_freq"
+            }
+          ],
+          "pulsed_concentration": 104.3,
+          "mismatch_concentration": 196.0,
+          "mismatch_type": "2D_geom_4D_freq"
+        },
+        {
+          "name": "Octahedron Family (N=6)",
+          "topology": "octahedron",
+          "N": 6,
+          "properties": {
+            "elements": [
+              "NaCl-type (Na,K,Rb,Cs + Cl,Br,I)",
+              "MgO",
+              "FeO",
+              "CoO",
+              "NiO",
+              "TiO2 (rutile)"
+            ],
+            "properties": {
+              "conductivity": "insulator (ionic) to semiconductor",
+              "magnetism": "varies \u2014 antiferro (NiO, CoO, FeO) or diamagnetic (MgO, NaCl)",
+              "hardness": "moderate",
+              "brittleness": "brittle (ionic cleavage)",
+              "optical": "transparent (wide gap)"
+            },
+            "geometric_note": "6 vertices, 3 perpendicular axes, sphericity=1.0. Highly symmetric = stable but locked."
+          },
+          "children": [
+            {
+              "name": "Trigonal Prism (N=6)",
+              "topology": "trigonal_prism",
+              "N": 6,
+              "properties": {
+                "elements": [
+                  "MoS2",
+                  "WS2",
+                  "NbS2",
+                  "TaS2",
+                  "NbSe2"
+                ],
+                "properties": {
+                  "conductivity": "semiconductor (MoS2) to metal (NbS2)",
+                  "magnetism": "diamagnetic to Pauli paramagnetic",
+                  "hardness": "soft (lubricant \u2014 layers slide)",
+                  "brittleness": "layered \u2014 flexible in-plane, cleaves between layers",
+                  "optical": "direct bandgap (monolayer MoS2)"
+                },
+                "geometric_note": "6 vertices but NOT octahedral. Two stacked triangles. Layered = slip planes between prism faces."
+              },
+              "pulsed_concentration": 25.2,
+              "mismatch_concentration": 44.8,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "Capped Octahedron (N=7)",
+              "topology": "capped_octahedron",
+              "N": 7,
+              "pulsed_concentration": 0,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            }
+          ],
+          "pulsed_concentration": 28.5,
+          "mismatch_concentration": 35.0,
+          "mismatch_type": "2D_geom_4D_freq"
+        },
+        {
+          "name": "Dipyramid Progression (N=3\u219212)",
+          "children": [
+            {
+              "name": "3-Dipyramid (N=5)",
+              "topology": "dipyramid_3fold",
+              "N": 5,
+              "pulsed_concentration": 14.8,
+              "mismatch_concentration": 24.7,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "4-Dipyramid (N=6)",
+              "topology": "dipyramid_4fold",
+              "N": 6,
+              "pulsed_concentration": 28.5,
+              "mismatch_concentration": 35.0,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "5-Dipyramid (N=7)",
+              "topology": "dipyramid_5fold",
+              "N": 7,
+              "pulsed_concentration": 45.3,
+              "mismatch_concentration": 41.8,
+              "mismatch_type": "2D_geom_3D_freq"
+            },
+            {
+              "name": "6-Dipyramid (N=8)",
+              "topology": "dipyramid_6fold",
+              "N": 8,
+              "pulsed_concentration": 47.6,
+              "mismatch_concentration": 43.5,
+              "mismatch_type": "2D_geom_3D_freq"
+            },
+            {
+              "name": "7-Dipyramid (N=9)",
+              "topology": "dipyramid_7fold",
+              "N": 9,
+              "pulsed_concentration": 47.8,
+              "mismatch_concentration": 49.1,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "8-Dipyramid (N=10)",
+              "topology": "dipyramid_8fold",
+              "N": 10,
+              "pulsed_concentration": 47.3,
+              "mismatch_concentration": 86.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "9-Dipyramid (N=11)",
+              "topology": "dipyramid_9fold",
+              "N": 11,
+              "pulsed_concentration": 45.6,
+              "mismatch_concentration": 97.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "10-Dipyramid (N=12)",
+              "topology": "dipyramid_10fold",
+              "N": 12,
+              "pulsed_concentration": 41.8,
+              "mismatch_concentration": 103.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "11-Dipyramid (N=13)",
+              "topology": "dipyramid_11fold",
+              "N": 13,
+              "pulsed_concentration": 40.5,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            },
+            {
+              "name": "12-Dipyramid (N=14)",
+              "topology": "dipyramid_12fold",
+              "N": 14,
+              "pulsed_concentration": 44.0,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            }
+          ]
+        },
+        {
+          "name": "Prism Progression (N=3\u219212)",
+          "children": [
+            {
+              "name": "3-Prism (N=6)",
+              "topology": "prism_3fold",
+              "N": 6,
+              "pulsed_concentration": 22.1,
+              "mismatch_concentration": 30.9,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "4-Prism (N=8)",
+              "topology": "prism_4fold",
+              "N": 8,
+              "pulsed_concentration": 24.9,
+              "mismatch_concentration": 54.6,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "5-Prism (N=10)",
+              "topology": "prism_5fold",
+              "N": 10,
+              "pulsed_concentration": 30.7,
+              "mismatch_concentration": 44.0,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "6-Prism (N=12)",
+              "topology": "prism_6fold",
+              "N": 12,
+              "pulsed_concentration": 37.4,
+              "mismatch_concentration": 56.6,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "7-Prism (N=14)",
+              "topology": "prism_7fold",
+              "N": 14,
+              "pulsed_concentration": 48.0,
+              "mismatch_concentration": 64.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "8-Prism (N=16)",
+              "topology": "prism_8fold",
+              "N": 16,
+              "pulsed_concentration": 71.2,
+              "mismatch_concentration": 91.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "9-Prism (N=18)",
+              "topology": "prism_9fold",
+              "N": 18,
+              "pulsed_concentration": 70.1,
+              "mismatch_concentration": 94.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "10-Prism (N=20)",
+              "topology": "prism_10fold",
+              "N": 20,
+              "pulsed_concentration": 71.3,
+              "mismatch_concentration": 76.1,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "11-Prism (N=22)",
+              "topology": "prism_11fold",
+              "N": 22,
+              "pulsed_concentration": 67.2,
+              "mismatch_concentration": 81.4,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "12-Prism (N=24)",
+              "topology": "prism_12fold",
+              "N": 24,
+              "pulsed_concentration": 68.0,
+              "mismatch_concentration": 72.7,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2D\u21923D Boundary \u2014 {7} Overtone",
+      "dimension": "2D\u21923D",
+      "children": [
+        {
+          "name": "Pentagonal Bipyramid (N=7)",
+          "topology": "pentagonal_bipyramid",
+          "N": 7,
+          "note": "{5} first appears as overtone through {7}",
+          "pulsed_concentration": 45.3,
+          "mismatch_concentration": 53.4,
+          "mismatch_type": "3D_geom_4D_freq"
+        },
+        {
+          "name": "Cube / Square Antiprism (N=8) \u2014 THE BRIDGE",
+          "topology": "cube_antiprism",
+          "N": 8,
+          "properties": {
+            "elements": [
+              "Fe",
+              "Cr",
+              "V",
+              "W",
+              "Mo",
+              "Nb",
+              "Ta",
+              "Na",
+              "K",
+              "Li",
+              "Ba"
+            ],
+            "properties": {
+              "conductivity": "metallic conductor",
+              "magnetism": "ferromagnetic (Fe, Cr) to paramagnetic (V, Mo, W) to nonmagnetic (Na, K)",
+              "hardness": "hard (W, Cr) to soft (Na, K)",
+              "brittleness": "ductile (most BCC metals) \u2014 the bridge geometry allows slip",
+              "optical": "metallic reflection",
+              "superconductivity": "Nb (Tc=9.25K), V (5.4K), Ta (4.5K)"
+            },
+            "geometric_note": "8 vertices, twist between top/bottom squares. The BRIDGE between {2,3} and {3,5}. Ductile because the antiprism twist allows geometric rearrangement under stress."
+          },
+          "children": [
+            {
+              "name": "Cube (twist=0\u00b0)",
+              "topology": "cube",
+              "N": 8,
+              "pulsed_concentration": 0,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            },
+            {
+              "name": "Square Antiprism (twist=45\u00b0)",
+              "topology": "square_antiprism",
+              "N": 8,
+              "pulsed_concentration": 0,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            },
+            {
+              "name": "Hexagonal Bipyramid (N=8)",
+              "topology": "hexagonal_bipyramid",
+              "N": 8,
+              "pulsed_concentration": 0,
+              "mismatch_concentration": 0,
+              "mismatch_type": null
+            }
+          ],
+          "pulsed_concentration": 50.3,
+          "mismatch_concentration": 55.1,
+          "mismatch_type": "2D_geom_4D_freq"
+        },
+        {
+          "name": "Stellated Octahedron (N=8)",
+          "topology": "stellated_octahedron",
+          "N": 8,
+          "properties": {
+            "elements": [
+              "[4Fe-4S] clusters in ferredoxins, aconitase, nitrogenase"
+            ],
+            "properties": {
+              "conductivity": "electron transfer (biological redox)",
+              "magnetism": "antiferromagnetic coupling between Fe atoms",
+              "hardness": "N/A (molecular cluster)",
+              "brittleness": "N/A",
+              "optical": "dark brown/black (broad absorption)"
+            },
+            "geometric_note": "Two interpenetrating tetrahedra. Each tetrahedron is {2,3} organized. The interpenetration creates REDOX channels between the two sub-lattices."
+          },
+          "note": "Two interpenetrating tetrahedra. [4Fe-4S] cubane cluster.",
+          "pulsed_concentration": 30.4,
+          "mismatch_concentration": 58.6,
+          "mismatch_type": "2D_geom_4D_freq"
+        },
+        {
+          "name": "Antiprism Progression (N=3\u219212)",
+          "children": [
+            {
+              "name": "3-Antiprism (N=6)",
+              "topology": "antiprism_3fold",
+              "N": 6,
+              "pulsed_concentration": 32.5,
+              "mismatch_concentration": 67.5,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "4-Antiprism (N=8)",
+              "topology": "antiprism_4fold",
+              "N": 8,
+              "pulsed_concentration": 29.8,
+              "mismatch_concentration": 52.0,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "5-Antiprism (N=10)",
+              "topology": "antiprism_5fold",
+              "N": 10,
+              "pulsed_concentration": 48.5,
+              "mismatch_concentration": 50.9,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "6-Antiprism (N=12)",
+              "topology": "antiprism_6fold",
+              "N": 12,
+              "pulsed_concentration": 57.4,
+              "mismatch_concentration": 62.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "7-Antiprism (N=14)",
+              "topology": "antiprism_7fold",
+              "N": 14,
+              "pulsed_concentration": 62.0,
+              "mismatch_concentration": 76.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "8-Antiprism (N=16)",
+              "topology": "antiprism_8fold",
+              "N": 16,
+              "pulsed_concentration": 59.0,
+              "mismatch_concentration": 82.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "9-Antiprism (N=18)",
+              "topology": "antiprism_9fold",
+              "N": 18,
+              "pulsed_concentration": 65.8,
+              "mismatch_concentration": 89.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "10-Antiprism (N=20)",
+              "topology": "antiprism_10fold",
+              "N": 20,
+              "pulsed_concentration": 69.3,
+              "mismatch_concentration": 77.1,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "11-Antiprism (N=22)",
+              "topology": "antiprism_11fold",
+              "N": 22,
+              "pulsed_concentration": 69.5,
+              "mismatch_concentration": 79.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "12-Antiprism (N=24)",
+              "topology": "antiprism_12fold",
+              "N": 24,
+              "pulsed_concentration": 69.9,
+              "mismatch_concentration": 78.7,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3D \u2014 {3,5} Regime",
+      "dimension": "3D",
+      "children": [
+        {
+          "name": "Pentagonal Antiprism (N=10)",
+          "topology": "pentagonal_antiprism",
+          "N": 10,
+          "note": "First full {5} closed structure",
+          "pulsed_concentration": 45.7,
+          "mismatch_concentration": 64.7,
+          "mismatch_type": "3D_geom_4D_freq"
+        },
+        {
+          "name": "Tricapped Trigonal Prism (N=9)",
+          "topology": "tricapped_trigonal_prism",
+          "N": 9,
+          "note": "{9}=3\u00b2 overtone. 3D recursion.",
+          "pulsed_concentration": 0,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "Icosahedron Family (N=12)",
+          "topology": "icosahedron",
+          "N": 12,
+          "properties": {
+            "elements": [
+              "B (boron)",
+              "Al-Mn quasicrystals",
+              "B4C",
+              "B12 clusters"
+            ],
+            "properties": {
+              "conductivity": "semiconductor to insulator",
+              "magnetism": "diamagnetic",
+              "hardness": "extremely hard (B4C = third hardest material)",
+              "brittleness": "very brittle",
+              "optical": "varies"
+            },
+            "geometric_note": "12 vertices, {5}-fold symmetry. Cannot tile space periodically = no slip planes = extreme hardness + brittleness. The {5} frustration LOCKS the structure."
+          },
+          "note": "Full {5} expression. 3D kissing number.",
+          "pulsed_concentration": 0,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "Cuboctahedron Family (N=12)",
+          "topology": "cuboctahedron",
+          "N": 12,
+          "properties": {
+            "elements": [
+              "Cu",
+              "Ag",
+              "Au",
+              "Al",
+              "Ni",
+              "Pt",
+              "Pd",
+              "Ir",
+              "Rh",
+              "Pb"
+            ],
+            "properties": {
+              "conductivity": "excellent conductor (Cu, Ag, Au, Al)",
+              "magnetism": "diamagnetic (Cu, Ag, Au, Al) to ferromagnetic (Ni) to paramagnetic (Pt, Pd)",
+              "hardness": "soft (Au, Ag, Cu, Al, Pb) to moderate (Ni, Pt)",
+              "brittleness": "highly ductile \u2014 most ductile metals are FCC",
+              "optical": "metallic reflection, Au/Cu colored"
+            },
+            "geometric_note": "12 vertices, sphericity=1.0. Maximum coordination = maximum slip systems = maximum ductility. Where {2,3} and {3,5} converge."
+          },
+          "note": "FCC/HCP geometry. Where {2,3} and {3,5} converge.",
+          "children": [
+            {
+              "name": "Cuboctahedron\u2192Icosahedron morph",
+              "topology": "cuboctahedron_ico",
+              "N": 12,
+              "note": "Continuous Mackay distortion between the two N=12 forms",
+              "pulsed_concentration": 62.2,
+              "mismatch_concentration": 110.5,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ],
+          "pulsed_concentration": 0,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "Helical Family",
+          "children": [
+            {
+              "name": "Helix N=6",
+              "topology": "helix_6",
+              "N": 6,
+              "pulsed_concentration": 23.5,
+              "mismatch_concentration": 30.5,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Helix N=8",
+              "topology": "helix_8",
+              "N": 8,
+              "pulsed_concentration": 30.3,
+              "mismatch_concentration": 46.9,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Helix N=10",
+              "topology": "helix_10",
+              "N": 10,
+              "pulsed_concentration": 35.8,
+              "mismatch_concentration": 61.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Helix N=12",
+              "topology": "helix_12",
+              "N": 12,
+              "pulsed_concentration": 39.7,
+              "mismatch_concentration": 61.0,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Helix N=18",
+              "topology": "helix_18",
+              "N": 18,
+              "pulsed_concentration": 50.6,
+              "mismatch_concentration": 79.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ]
+        },
+        {
+          "name": "Toroidal Family",
+          "children": [
+            {
+              "name": "Torus N=7",
+              "topology": "torus_7",
+              "N": 7,
+              "properties": {
+                "elements": [
+                  "N/A \u2014 biological machines only"
+                ],
+                "properties": {
+                  "conductivity": "N/A",
+                  "magnetism": "N/A",
+                  "hardness": "N/A",
+                  "brittleness": "N/A",
+                  "function": "rotational machine \u2014 protein folding (GroEL), protein degradation (proteasome)"
+                },
+                "geometric_note": "7-fold ring. Non-crystallographic = cannot tile = creates functional CAVITY. Requires energy (ATP) to maintain. The {7} overtone geometry."
+              },
+              "pulsed_concentration": 20.4,
+              "mismatch_concentration": 33.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Torus N=8",
+              "topology": "torus_8",
+              "N": 8,
+              "properties": null,
+              "pulsed_concentration": 25.3,
+              "mismatch_concentration": 19.9,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Torus N=10",
+              "topology": "torus_10",
+              "N": 10,
+              "properties": null,
+              "pulsed_concentration": 36.7,
+              "mismatch_concentration": 62.2,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Torus N=12",
+              "topology": "torus_12",
+              "N": 12,
+              "properties": null,
+              "pulsed_concentration": 34.8,
+              "mismatch_concentration": 57.4,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Torus N=14",
+              "topology": "torus_14",
+              "N": 14,
+              "properties": null,
+              "pulsed_concentration": 37.6,
+              "mismatch_concentration": 55.1,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ]
+        },
+        {
+          "name": "Dodecahedron (N=20)",
+          "topology": "dodecahedron",
+          "N": 20,
+          "note": "{5}-dominated. Dual of icosahedron.",
+          "pulsed_concentration": 0,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "C60 Fullerene (N=60)",
+          "topology": "fullerene_c60",
+          "N": 60,
+          "properties": {
+            "elements": [
+              "C60 buckminsterfullerene",
+              "K3C60 (Tc=18K)",
+              "Cs3C60 (Tc=38K)"
+            ],
+            "properties": {
+              "conductivity": "semiconductor (pure) to superconductor (doped)",
+              "magnetism": "diamagnetic (pure) to superconducting (doped)",
+              "hardness": "soft (molecular solid)",
+              "brittleness": "molecular crystal, cleaves",
+              "optical": "UV-Vis absorption, radical scavenger",
+              "superconductivity": "K3C60 Tc=18K, Cs3C60 Tc=38K \u2014 HIGHEST molecular SC"
+            },
+            "geometric_note": "Truncated icosahedron. 12 pentagons + 20 hexagons. {5}-fold symmetry creates electron trapping. Doping fills the {5} resonant states \u2192 SC."
+          },
+          "note": "Truncated icosahedron. {5}-resonant electron trap.",
+          "pulsed_concentration": 63.0,
+          "mismatch_concentration": 152.3,
+          "mismatch_type": "3D_geom_4D_freq"
+        },
+        {
+          "name": "Archimedean Solids",
+          "children": [
+            {
+              "name": "Truncated Tetrahedron (N=12)",
+              "topology": "truncated_tetrahedron",
+              "N": 12,
+              "pulsed_concentration": 24.8,
+              "mismatch_concentration": 32.5,
+              "mismatch_type": "2D_geom_4D_freq"
+            },
+            {
+              "name": "Truncated Octahedron (N=24)",
+              "topology": "truncated_octahedron",
+              "N": 24,
+              "note": "Space-filler. BCC Wigner-Seitz cell. Sodalite cage.",
+              "pulsed_concentration": 59.6,
+              "mismatch_concentration": 71.9,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3D\u21924D Boundary",
+      "dimension": "3D\u21924D",
+      "children": [
+        {
+          "name": "Heptagonal Prism (N=14)",
+          "topology": "heptagonal_prism",
+          "N": 14,
+          "note": "{7} overtone at scale. 14={2}\u00d7{7}.",
+          "pulsed_concentration": 31.4,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "Pentagrammic Star (N=10)",
+          "topology": "pentagrammic_star",
+          "N": 10,
+          "note": "Star geometry. Quasicrystal motif.",
+          "pulsed_concentration": 35.5,
+          "mismatch_concentration": 55.6,
+          "mismatch_type": "3D_geom_4D_freq"
+        }
+      ]
+    },
+    {
+      "name": "f|t Fundamental",
+      "dimension": "fundamental",
+      "children": [
+        {
+          "name": "Bicone Family",
+          "topology": "bicone",
+          "N": 10,
+          "properties": {
+            "elements": [
+              "UO2^2+ uranyl complexes"
+            ],
+            "properties": {
+              "conductivity": "varies",
+              "magnetism": "paramagnetic (U)",
+              "hardness": "N/A (molecular geometry)",
+              "brittleness": "N/A",
+              "optical": "fluorescent (uranyl green)",
+              "radioactivity": "alpha emitter (U)"
+            },
+            "geometric_note": "Two cones apex-to-apex. Axial symmetry with equatorial ring. The f|t reading shape \u2014 depth (axial) and spread (equatorial) simultaneously."
+          },
+          "note": "The cipher's reading shape. f(down) + |t(up).",
+          "children": [
+            {
+              "name": "Symmetric Bicone",
+              "topology": "bicone",
+              "N": 10,
+              "pulsed_concentration": 47.3,
+              "mismatch_concentration": 86.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            },
+            {
+              "name": "Asymmetric Bicone",
+              "topology": "bicone_asymmetric",
+              "N": 10,
+              "pulsed_concentration": 47.3,
+              "mismatch_concentration": 86.3,
+              "mismatch_type": "3D_geom_4D_freq"
+            }
+          ],
+          "pulsed_concentration": 47.3,
+          "mismatch_concentration": 86.3,
+          "mismatch_type": "3D_geom_4D_freq"
+        }
+      ]
+    },
+    {
+      "name": "4D \u2014 Regular Polytopes",
+      "dimension": "4D",
+      "children": [
+        {
+          "name": "5-cell (N=5)",
+          "topology": "5cell",
+          "N": 5,
+          "note": "4D tetrahedron. Simplest 4D structure.",
+          "pulsed_concentration": 21.4,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "Tesseract (N=16)",
+          "topology": "tesseract",
+          "N": 16,
+          "note": "4D cube. Hypercubic lattice.",
+          "pulsed_concentration": 46.7,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "16-cell (N=8)",
+          "topology": "16cell",
+          "N": 8,
+          "note": "4D octahedron. Dual of tesseract.",
+          "pulsed_concentration": 28.5,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "24-cell (N=24)",
+          "topology": "24cell",
+          "N": 24,
+          "properties": {
+            "elements": [
+              "N/A \u2014 4D geometry, no direct 3D material"
+            ],
+            "properties": {
+              "conductivity": "theoretical \u2014 4D conductivity",
+              "magnetism": "theoretical \u2014 4D magnetic coupling"
+            },
+            "geometric_note": "UNIQUE TO 4D. Self-dual. 24 vertices, 96 edges. Root system D4. The matter/antimatter fork. No 3D analog exists."
+          },
+          "note": "UNIQUE TO 4D. Self-dual. Matter/antimatter fork.",
+          "pulsed_concentration": 61.1,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "120-cell (N=600)",
+          "topology": "120cell",
+          "N": 120,
+          "note": "4D dodecahedron. {5}-dominated.",
+          "pulsed_concentration": 119.9,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        },
+        {
+          "name": "600-cell (N=120)",
+          "topology": "600cell",
+          "N": 120,
+          "note": "4D icosahedron. 4D kissing number.",
+          "pulsed_concentration": 124.2,
+          "mismatch_concentration": 0,
+          "mismatch_type": null
+        }
+      ]
+    }
+  ]
+}

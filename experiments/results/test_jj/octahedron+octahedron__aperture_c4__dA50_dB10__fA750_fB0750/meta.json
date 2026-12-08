@@ -1,0 +1,16 @@
+{
+  "config_id": "octahedron+octahedron__aperture_c4__dA50_dB10__fA750_fB0750",
+  "shape_A": "octahedron",
+  "shape_B": "octahedron",
+  "topology": "aperture",
+  "coupling_val": 4,
+  "f_A_hz": 1125000000.0,
+  "decoh_A": 0.5,
+  "f_B_hz": 1125000000.0,
+  "decoh_B": 0.1,
+  "source_snapshot": "_scripts/full_phase1_2026-05-12T04-33-07",
+  "nx": 128,
+  "steps_used": 7777,
+  "elapsed_total_s": 3126.675190925598,
+  "run_timestamp": "2026-05-12T06:54:24"
+}

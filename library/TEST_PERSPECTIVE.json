@@ -1,0 +1,3840 @@
+{
+  "test": "DIMENSIONAL_PERSPECTIVE",
+  "date": "2026-04-09",
+  "method": "Thomson for CN<=6 (2D), terrain for CN>=7 (3D)",
+  "decoherence": 0.5,
+  "result": {
+    "good": 91,
+    "partial": 16,
+    "miss": 0,
+    "angle_hit": 341,
+    "angle_total": 363
+  },
+  "results": [
+    {
+      "Z": 1,
+      "sym": "H",
+      "cn": 12,
+      "topo": 1.0,
+      "pitch": 4.15,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 57.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 175.0,
+          "diff": 5.0,
+          "signed": -5.0,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 2,
+      "sym": "He",
+      "cn": 12,
+      "topo": 1.1,
+      "pitch": 4.93,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 66.0,
+          "diff": 6.0,
+          "signed": 6.0,
+          "hit": false
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 122.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 176.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 3,
+      "sym": "Li",
+      "cn": 8,
+      "topo": 1.19,
+      "pitch": 5.23,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 70.0,
+          "diff": 0.5,
+          "signed": -0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 99.0,
+          "diff": 10.5,
+          "signed": -10.5,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 4,
+      "sym": "Be",
+      "cn": 12,
+      "topo": 1.23,
+      "pitch": 5.37,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 63.0,
+          "diff": 3.0,
+          "signed": 3.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 176.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 5,
+      "sym": "B",
+      "cn": 6,
+      "topo": 1.26,
+      "pitch": 5.47,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 90.0,
+          "diff": 30.0,
+          "signed": 30.0,
+          "hit": false
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 90.0,
+          "diff": 30.0,
+          "signed": -30.0,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 6,
+      "sym": "C",
+      "cn": 4,
+      "topo": 1.27,
+      "pitch": 5.53,
+      "fill": 0.333,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 10,
+      "sym": "Ne",
+      "cn": 12,
+      "topo": 1.35,
+      "pitch": 5.81,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 177.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 11,
+      "sym": "Na",
+      "cn": 8,
+      "topo": 1.37,
+      "pitch": 5.88,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 118.0,
+          "diff": 8.5,
+          "signed": 8.5,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 12,
+      "sym": "Mg",
+      "cn": 12,
+      "topo": 1.38,
+      "pitch": 5.91,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 177.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 13,
+      "sym": "Al",
+      "cn": 12,
+      "topo": 1.4,
+      "pitch": 5.97,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 177.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 14,
+      "sym": "Si",
+      "cn": 4,
+      "topo": 1.4,
+      "pitch": 5.99,
+      "fill": 0.333,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 18,
+      "sym": "Ar",
+      "cn": 12,
+      "topo": 1.46,
+      "pitch": 6.18,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 116.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 19,
+      "sym": "K",
+      "cn": 8,
+      "topo": 1.45,
+      "pitch": 6.16,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 114.0,
+          "diff": 4.5,
+          "signed": 4.5,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "Z": 20,
+      "sym": "Ca",
+      "cn": 12,
+      "topo": 1.46,
+      "pitch": 6.18,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 116.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 21,
+      "sym": "Sc",
+      "cn": 12,
+      "topo": 1.47,
+      "pitch": 6.24,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 115.0,
+          "diff": 5.0,
+          "signed": -5.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 22,
+      "sym": "Ti",
+      "cn": 12,
+      "topo": 1.48,
+      "pitch": 6.27,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 124.0,
+          "diff": 4.0,
+          "signed": 4.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 23,
+      "sym": "V",
+      "cn": 8,
+      "topo": 1.49,
+      "pitch": 6.3,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 24,
+      "sym": "Cr",
+      "cn": 8,
+      "topo": 1.5,
+      "pitch": 6.32,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 25,
+      "sym": "Mn",
+      "cn": 8,
+      "topo": 1.51,
+      "pitch": 6.34,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 65.0,
+          "diff": 5.0,
+          "signed": 5.0,
+          "hit": false
+        },
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 86.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        },
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 26,
+      "sym": "Fe",
+      "cn": 8,
+      "topo": 1.52,
+      "pitch": 6.35,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 70.0,
+          "diff": 0.5,
+          "signed": -0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 109.0,
+          "diff": 0.5,
+          "signed": -0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 27,
+      "sym": "Co",
+      "cn": 12,
+      "topo": 1.54,
+      "pitch": 6.38,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 122.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 28,
+      "sym": "Ni",
+      "cn": 12,
+      "topo": 1.54,
+      "pitch": 6.38,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 122.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 29,
+      "sym": "Cu",
+      "cn": 12,
+      "topo": 1.57,
+      "pitch": 6.42,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 30,
+      "sym": "Zn",
+      "cn": 12,
+      "topo": 1.58,
+      "pitch": 6.44,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 31,
+      "sym": "Ga",
+      "cn": 6,
+      "topo": 1.6,
+      "pitch": 6.47,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 85,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": 5.0,
+          "hit": false
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 95,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": -5.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 32,
+      "sym": "Ge",
+      "cn": 4,
+      "topo": 1.62,
+      "pitch": 6.49,
+      "fill": 0.333,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 33,
+      "sym": "As",
+      "cn": 6,
+      "topo": 1.63,
+      "pitch": 6.51,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 34,
+      "sym": "Se",
+      "cn": 6,
+      "topo": 1.65,
+      "pitch": 6.54,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 35,
+      "sym": "Br",
+      "cn": 6,
+      "topo": 1.66,
+      "pitch": 6.54,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 85,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": 5.0,
+          "hit": false
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 95,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": -5.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 36,
+      "sym": "Kr",
+      "cn": 12,
+      "topo": 1.67,
+      "pitch": 6.57,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 37,
+      "sym": "Rb",
+      "cn": 8,
+      "topo": 1.68,
+      "pitch": 6.58,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 72.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 107.0,
+          "diff": 2.5,
+          "signed": -2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 38,
+      "sym": "Sr",
+      "cn": 12,
+      "topo": 1.69,
+      "pitch": 6.59,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 39,
+      "sym": "Y",
+      "cn": 12,
+      "topo": 1.7,
+      "pitch": 6.6,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 40,
+      "sym": "Zr",
+      "cn": 12,
+      "topo": 1.71,
+      "pitch": 6.61,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 41,
+      "sym": "Nb",
+      "cn": 8,
+      "topo": 1.71,
+      "pitch": 6.62,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 72.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 107.0,
+          "diff": 2.5,
+          "signed": -2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 42,
+      "sym": "Mo",
+      "cn": 8,
+      "topo": 1.73,
+      "pitch": 6.64,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 72.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 108.0,
+          "diff": 1.5,
+          "signed": -1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 43,
+      "sym": "Tc",
+      "cn": 12,
+      "topo": 1.73,
+      "pitch": 6.65,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 44,
+      "sym": "Ru",
+      "cn": 12,
+      "topo": 1.75,
+      "pitch": 6.66,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 45,
+      "sym": "Rh",
+      "cn": 12,
+      "topo": 1.75,
+      "pitch": 6.67,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 46,
+      "sym": "Pd",
+      "cn": 12,
+      "topo": 1.77,
+      "pitch": 6.69,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 47,
+      "sym": "Ag",
+      "cn": 12,
+      "topo": 1.77,
+      "pitch": 6.7,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 48,
+      "sym": "Cd",
+      "cn": 12,
+      "topo": 1.79,
+      "pitch": 6.72,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 93.0,
+          "diff": 3.0,
+          "signed": 3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 49,
+      "sym": "In",
+      "cn": 12,
+      "topo": 1.79,
+      "pitch": 6.73,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 93.0,
+          "diff": 3.0,
+          "signed": 3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 50,
+      "sym": "Sn",
+      "cn": 4,
+      "topo": 1.81,
+      "pitch": 6.75,
+      "fill": 0.333,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 51,
+      "sym": "Sb",
+      "cn": 6,
+      "topo": 1.82,
+      "pitch": 6.76,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 52,
+      "sym": "Te",
+      "cn": 6,
+      "topo": 1.84,
+      "pitch": 6.79,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 53,
+      "sym": "I",
+      "cn": 6,
+      "topo": 1.83,
+      "pitch": 6.78,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 85,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": 5.0,
+          "hit": false
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 95,
+          "got": 90.0,
+          "diff": 5.0,
+          "signed": -5.0,
+          "hit": false
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 54,
+      "sym": "Xe",
+      "cn": 12,
+      "topo": 1.85,
+      "pitch": 6.8,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "PARTIAL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 86.0,
+          "diff": 4.0,
+          "signed": -4.0,
+          "hit": false
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 55,
+      "sym": "Cs",
+      "cn": 8,
+      "topo": 1.85,
+      "pitch": 6.81,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 72.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 56,
+      "sym": "Ba",
+      "cn": 8,
+      "topo": 1.86,
+      "pitch": 6.82,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 72.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 57,
+      "sym": "La",
+      "cn": 12,
+      "topo": 1.87,
+      "pitch": 6.83,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 93.0,
+          "diff": 3.0,
+          "signed": 3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 58,
+      "sym": "Ce",
+      "cn": 12,
+      "topo": 1.87,
+      "pitch": 6.84,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 59,
+      "sym": "Pr",
+      "cn": 12,
+      "topo": 1.87,
+      "pitch": 6.84,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 60,
+      "sym": "Nd",
+      "cn": 12,
+      "topo": 1.88,
+      "pitch": 6.85,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 61,
+      "sym": "Pm",
+      "cn": 12,
+      "topo": 1.88,
+      "pitch": 6.85,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 62,
+      "sym": "Sm",
+      "cn": 12,
+      "topo": 1.9,
+      "pitch": 6.87,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 63,
+      "sym": "Eu",
+      "cn": 8,
+      "topo": 1.9,
+      "pitch": 6.88,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 108.0,
+          "diff": 1.5,
+          "signed": -1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 64,
+      "sym": "Gd",
+      "cn": 12,
+      "topo": 1.91,
+      "pitch": 6.9,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 65,
+      "sym": "Tb",
+      "cn": 12,
+      "topo": 1.92,
+      "pitch": 6.9,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 66,
+      "sym": "Dy",
+      "cn": 12,
+      "topo": 1.93,
+      "pitch": 6.91,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 67,
+      "sym": "Ho",
+      "cn": 12,
+      "topo": 1.93,
+      "pitch": 6.92,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 68,
+      "sym": "Er",
+      "cn": 12,
+      "topo": 1.94,
+      "pitch": 6.93,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 69,
+      "sym": "Tm",
+      "cn": 12,
+      "topo": 1.94,
+      "pitch": 6.93,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 70,
+      "sym": "Yb",
+      "cn": 12,
+      "topo": 1.95,
+      "pitch": 6.95,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 71,
+      "sym": "Lu",
+      "cn": 12,
+      "topo": 1.96,
+      "pitch": 6.95,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 72,
+      "sym": "Hf",
+      "cn": 12,
+      "topo": 1.96,
+      "pitch": 6.96,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 61.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 73,
+      "sym": "Ta",
+      "cn": 8,
+      "topo": 1.97,
+      "pitch": 6.97,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 109.0,
+          "diff": 0.5,
+          "signed": -0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 74,
+      "sym": "W",
+      "cn": 8,
+      "topo": 1.97,
+      "pitch": 6.98,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 110.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 75,
+      "sym": "Re",
+      "cn": 12,
+      "topo": 1.98,
+      "pitch": 6.98,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 76,
+      "sym": "Os",
+      "cn": 12,
+      "topo": 1.99,
+      "pitch": 6.99,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 77,
+      "sym": "Ir",
+      "cn": 12,
+      "topo": 1.99,
+      "pitch": 7.0,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 78,
+      "sym": "Pt",
+      "cn": 12,
+      "topo": 2.0,
+      "pitch": 7.01,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 79,
+      "sym": "Au",
+      "cn": 12,
+      "topo": 2.0,
+      "pitch": 7.01,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 92.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 80,
+      "sym": "Hg",
+      "cn": 6,
+      "topo": 2.02,
+      "pitch": 7.02,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 81,
+      "sym": "Tl",
+      "cn": 12,
+      "topo": 2.04,
+      "pitch": 7.03,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 82,
+      "sym": "Pb",
+      "cn": 12,
+      "topo": 2.06,
+      "pitch": 7.04,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 91.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 119.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 83,
+      "sym": "Bi",
+      "cn": 6,
+      "topo": 2.07,
+      "pitch": 7.04,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 84,
+      "sym": "Po",
+      "cn": 6,
+      "topo": 2.07,
+      "pitch": 7.04,
+      "fill": 0.5,
+      "perspective": "2D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 180.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 86,
+      "sym": "Rn",
+      "cn": 12,
+      "topo": 2.14,
+      "pitch": 7.07,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 90.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 87,
+      "sym": "Fr",
+      "cn": 8,
+      "topo": 2.14,
+      "pitch": 7.08,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 88,
+      "sym": "Ra",
+      "cn": 8,
+      "topo": 2.16,
+      "pitch": 7.08,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 89,
+      "sym": "Ac",
+      "cn": 12,
+      "topo": 2.16,
+      "pitch": 7.09,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 90,
+      "sym": "Th",
+      "cn": 12,
+      "topo": 2.19,
+      "pitch": 7.1,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 91,
+      "sym": "Pa",
+      "cn": 8,
+      "topo": 2.18,
+      "pitch": 7.09,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 62.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 89.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 92,
+      "sym": "U",
+      "cn": 8,
+      "topo": 2.22,
+      "pitch": 7.11,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 62.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 93,
+      "sym": "Np",
+      "cn": 8,
+      "topo": 2.21,
+      "pitch": 7.11,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 62.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 111.0,
+          "diff": 1.5,
+          "signed": 1.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 94,
+      "sym": "Pu",
+      "cn": 8,
+      "topo": 2.25,
+      "pitch": 7.12,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 62.0,
+          "diff": 2.0,
+          "signed": 2.0,
+          "hit": true
+        },
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 112.0,
+          "diff": 2.5,
+          "signed": 2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 95,
+      "sym": "Am",
+      "cn": 12,
+      "topo": 2.24,
+      "pitch": 7.12,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 96,
+      "sym": "Cm",
+      "cn": 12,
+      "topo": 2.26,
+      "pitch": 7.13,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 97,
+      "sym": "Bk",
+      "cn": 12,
+      "topo": 2.26,
+      "pitch": 7.13,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 98,
+      "sym": "Cf",
+      "cn": 12,
+      "topo": 2.28,
+      "pitch": 7.14,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 99,
+      "sym": "Es",
+      "cn": 12,
+      "topo": 2.28,
+      "pitch": 7.14,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 88.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 103,
+      "sym": "Lr",
+      "cn": 12,
+      "topo": 2.33,
+      "pitch": 7.16,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 104,
+      "sym": "Rf",
+      "cn": 12,
+      "topo": 2.35,
+      "pitch": 7.17,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 105,
+      "sym": "Db",
+      "cn": 8,
+      "topo": 2.35,
+      "pitch": 7.17,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 112.0,
+          "diff": 2.5,
+          "signed": 2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 106,
+      "sym": "Sg",
+      "cn": 8,
+      "topo": 2.37,
+      "pitch": 7.18,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 112.0,
+          "diff": 2.5,
+          "signed": 2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 107,
+      "sym": "Bh",
+      "cn": 8,
+      "topo": 2.37,
+      "pitch": 7.18,
+      "fill": 0.667,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 70.5,
+          "got": 71.0,
+          "diff": 0.5,
+          "signed": 0.5,
+          "hit": true
+        },
+        {
+          "exp": 109.5,
+          "got": 112.0,
+          "diff": 2.5,
+          "signed": 2.5,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 108,
+      "sym": "Hs",
+      "cn": 12,
+      "topo": 2.36,
+      "pitch": 7.17,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 109,
+      "sym": "Mt",
+      "cn": 12,
+      "topo": 2.39,
+      "pitch": 7.19,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 121.0,
+          "diff": 1.0,
+          "signed": 1.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 110,
+      "sym": "Ds",
+      "cn": 12,
+      "topo": 2.41,
+      "pitch": 7.2,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 111,
+      "sym": "Rg",
+      "cn": 12,
+      "topo": 2.4,
+      "pitch": 7.19,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 60.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 112,
+      "sym": "Cn",
+      "cn": 12,
+      "topo": 2.42,
+      "pitch": 7.2,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 113,
+      "sym": "Nh",
+      "cn": 12,
+      "topo": 2.42,
+      "pitch": 7.2,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 114,
+      "sym": "Fl",
+      "cn": 12,
+      "topo": 2.44,
+      "pitch": 7.21,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 115,
+      "sym": "Mc",
+      "cn": 12,
+      "topo": 2.44,
+      "pitch": 7.21,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 116,
+      "sym": "Lv",
+      "cn": 12,
+      "topo": 2.46,
+      "pitch": 7.22,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "Z": 118,
+      "sym": "Og",
+      "cn": 12,
+      "topo": 2.46,
+      "pitch": 7.22,
+      "fill": 1.0,
+      "perspective": "3D",
+      "status": "ALL",
+      "matched": [
+        {
+          "exp": 60,
+          "got": 59.0,
+          "diff": 1.0,
+          "signed": -1.0,
+          "hit": true
+        },
+        {
+          "exp": 90,
+          "got": 87.0,
+          "diff": 3.0,
+          "signed": -3.0,
+          "hit": true
+        },
+        {
+          "exp": 120,
+          "got": 120.0,
+          "diff": 0.0,
+          "signed": 0.0,
+          "hit": true
+        },
+        {
+          "exp": 180,
+          "got": 178.0,
+          "diff": 2.0,
+          "signed": -2.0,
+          "hit": true
+        }
+      ]
+    }
+  ]
+}

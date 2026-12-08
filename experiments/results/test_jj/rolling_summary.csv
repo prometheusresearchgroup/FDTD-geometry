@@ -1,0 +1,1 @@
+timestamp,config_id,shape_A,shape_B,topology,coupling_val,f_A_ghz,decoh_A,f_B_ghz,decoh_B,steps_used,cos_joint_vs_r1,cos_cellA_vs_singleA,cos_cellB_vs_singleB,joint_total_energy,r1_total_energy,magnitude_ratio,n_joint_peaks,elapsed_s,emergence_flag,invalid_zero_field,diverged

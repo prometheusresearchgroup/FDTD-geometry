@@ -1,0 +1,16 @@
+{
+  "arm": "vacuum",
+  "mag_ratio": 6.0821588652982555e-18,
+  "vert_A_mag_at_fdrive": 727.5318410366853,
+  "vert_B_mag_at_fdrive": 727.5318292568846,
+  "joint_mag_at_fdrive": 4.424964200924727e-15,
+  "decay_ratio": 2.9230910226054587,
+  "energy_early_avg": 64.76669311523438,
+  "energy_late_avg": 189.31893920898438,
+  "f_drive_hz": 1500000000.0,
+  "n_steps": 400,
+  "n_samples": 200,
+  "n_cavity_cells": 91890,
+  "n_fill_cells": 9189,
+  "wall_seconds": 28.61515474319458
+}

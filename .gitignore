@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.npy
+*.npz
+*.h5
+results_*/
+logs/
+.env

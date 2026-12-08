@@ -1,0 +1,16 @@
+{
+  "arm": "vacuum",
+  "concentration_factor": 0.006560730980709195,
+  "Q_factor": 0.6549317116119817,
+  "uniformity_error_7fold": 3.6053979823531614,
+  "absorption_fraction": 0.0,
+  "decay_ratio": 2.9229320105174357,
+  "energy_early_avg": 0.0023255092091858387,
+  "energy_late_avg": 0.006797305308282375,
+  "f_drive_hz": 1500000000.0,
+  "n_steps": 400,
+  "n_samples": 200,
+  "n_cavity_cells": 44763,
+  "n_fill_cells": 12981,
+  "wall_seconds": 28.36372470855713
+}

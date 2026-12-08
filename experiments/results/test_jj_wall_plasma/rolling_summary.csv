@@ -1,0 +1,1 @@
+timestamp,config_id,phase,plasma_omega_p_hz,plasma_gamma_hz,glass_thickness_m,glass_eps_r,drive_freq_ghz,cos_joint_vs_r1,magnitude_ratio,n_joint_peaks,boundary_vertex_leakage_score,transmission_db,plasma_regime,elapsed_s,diverged

@@ -1,0 +1,15 @@
+{
+  "shape": "bicone",
+  "topology": "near_field",
+  "gap_cells": 4,
+  "f_drive_hz": 1500000000.0,
+  "decoh": 0.3,
+  "n_steps": 400,
+  "sample_every": 2,
+  "fill_fraction": 0.1,
+  "lorentz_omega_0_hz": 9424777960.769379,
+  "lorentz_omega_p_hz": 2827433388.2308135,
+  "lorentz_gamma_hz": 942477796.0769379,
+  "monolithic_eps_r": 50.0,
+  "git_pinned": "test_bc_trap_composite.py 2026-05-15"
+}

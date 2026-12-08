@@ -1,0 +1,15 @@
+{
+  "config_id": "octahedron+octahedron__shared_wall_c0__dA20_dB40__fA750_fB0618",
+  "shape_A": "octahedron",
+  "shape_B": "octahedron",
+  "topology": "shared_wall",
+  "coupling_val": 0,
+  "f_A_hz": 1125000000.0,
+  "decoh_A": 0.2,
+  "f_B_hz": 927000000.0,
+  "decoh_B": 0.4,
+  "nx": 128,
+  "steps_used": 6481,
+  "elapsed_total_s": 2604.704896211624,
+  "run_timestamp": "2026-05-12T00:30:13"
+}

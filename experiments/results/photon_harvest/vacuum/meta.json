@@ -1,0 +1,13 @@
+{
+  "shape": "prism_7fold",
+  "f_drive_hz": 1500000000.0,
+  "decoh": 0.3,
+  "n_steps": 400,
+  "sample_every": 2,
+  "fill_fraction": 0.29,
+  "lorentz_omega_0_hz": 9424777960.769379,
+  "lorentz_omega_p_hz": 3769911184.3077517,
+  "lorentz_gamma_hz": 1884955592.1538758,
+  "monolithic_eps_r": 30.0,
+  "git_pinned": "test_photon_harvest_composite.py 2026-05-15"
+}

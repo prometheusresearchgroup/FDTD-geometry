@@ -1,0 +1,284 @@
+{
+  "stellated_octahedron": {
+    "periodic_table": "[4Fe-4S] cubane cluster: Fe + S interpenetrating tetrahedra",
+    "materials": "NaCl rock salt, fluorite CaF2, diamond cubic \u2014 all interpenetrating tetrahedral sub-lattices",
+    "biology": "Universal: 4Fe-4S ferredoxins, aconitase, nitrogenase FeMo-cofactor, Complex I, Complex II, DNA repair glycosylases",
+    "chemistry": "[4Fe-4S]^n+ cubane clusters, [Mo4S4]^n+, [W4S4]^n+, cubane C8H8"
+  },
+  "pentagrammic_star": {
+    "periodic_table": "Not observed (5-fold crystallographically forbidden)",
+    "materials": "Quasicrystals: Al-Cu-Fe icosahedrite, Shechtman 1984 Al-Mn, Penrose tiling photonic crystals",
+    "biology": "Echinoderms (starfish 5-fold symmetry), radiolarian skeletons, Rosaceae flower petals",
+    "chemistry": "Cyclopentadienyl ligands, corannulene C20H10, metallocene eclipsed Cp stagger"
+  },
+  "bicone": {
+    "periodic_table": "Uranyl UO2^2+ complexes (axial O + equatorial ring)",
+    "materials": "Vesuvianite crystals, pyromorphite, carbon bicone nanostructures",
+    "biology": "HIV-1 capsid (asymmetric cone), bacteriophage T4 prolate heads, radiolarian skeletons",
+    "chemistry": "Organometallic half-sandwich complexes, IF5 envelope, linear biradicals"
+  },
+  "bicone_asymmetric": {
+    "periodic_table": "Vanadyl VO^2+ complexes (unequal axial bonds), molybdenyl MoO^4+",
+    "materials": "HIV-1 capsid (7 pentamers wide end, 5 narrow), chalcopyrite CuFeS2",
+    "biology": "HIV-1 capsid, lentiviral capsids",
+    "chemistry": "VO(acac)2, niobyl NbO^3+, molybdenyl complexes"
+  },
+  "dipyramid_3fold": {
+    "periodic_table": "P in PCl5, As in AsF5, Fe in Fe(CO)5",
+    "materials": "Wurtzite interstices, Fe(CO)5 liquid",
+    "biology": "Phosphoryl transfer transition states (ALL kinases, polymerases), vanadium haloperoxidases",
+    "chemistry": "PCl5, PF5, AsF5, SbCl5, Fe(CO)5, Berry pseudorotation"
+  },
+  "dipyramid_4fold": {
+    "periodic_table": "Jahn-Teller: Cu^2+ in CuF2, Cr^2+, Mn^3+",
+    "materials": "Rutile TiO2, anatase, cassiterite SnO2, zircon ZrSiO4, ~175 minerals in 4/mmm class",
+    "biology": "Cu^2+ in laccase, ascorbate oxidase (Jahn-Teller distorted)",
+    "chemistry": "CuF2, [Cu(H2O)6]^2+, MnF3, SF6 (symmetric = octahedron)"
+  },
+  "dipyramid_5fold": {
+    "periodic_table": "I in IF7, Mo in [Mo(CN)7]^3-, W, Nb, U, Dy/Tb/Er (SMMs)",
+    "materials": "Polyoxometalates MoO7/WO7 building blocks, columbite NbO7, garnet/epidote minerals",
+    "biology": "V-nitrogenase FeV cofactor, Mo-nitrogenase FeMo-co",
+    "chemistry": "IF7, [Mo(CN)7]^3-, [ReF7], [UO2F5]^3-"
+  },
+  "dipyramid_6fold": {
+    "periodic_table": "Not common as coordination; crystal morphology class 6/m",
+    "materials": "Apatite group (hydroxyapatite, fluorapatite), mimetite, vanadinite, ~50 minerals",
+    "biology": "Hydroxyapatite in bone and tooth enamel",
+    "chemistry": "Theoretical f-element d3f hybridization, [Re7C(CO)21]^3-"
+  },
+  "dipyramid_7fold": {
+    "periodic_table": "Not observed (7-fold crystallographically forbidden)",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed \u2014 theoretical polyhedron"
+  },
+  "dipyramid_8fold": {
+    "periodic_table": "Not observed",
+    "materials": "Quasicrystal approximant phases only",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "dipyramid_9fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "dipyramid_10fold": {
+    "periodic_table": "Not observed",
+    "materials": "Decagonal quasicrystals (Khatyrka meteorite Al71Ni24Fe5)",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "dipyramid_11fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "dipyramid_12fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "antiprism_3fold": {
+    "periodic_table": "ALL CN=6 transition metals: Fe, Co, Ni, Cr, Mn, Mo, W, Re, Os, Ir, Pt; S in SF6",
+    "materials": "NaCl, perovskite, TiO2 (rutile/anatase), spinel, corundum, hematite",
+    "biology": "Cobalamin B12, chlorophyll Mg, cytochrome c Fe, hemoglobin Fe, transferrin Fe, Mn-SOD",
+    "chemistry": "[Co(NH3)6]^3+, [Fe(CN)6]^4-, SF6, Mo(CO)6 \u2014 THE paradigm CN=6 geometry"
+  },
+  "antiprism_4fold": {
+    "periodic_table": "Ta in [TaF8]^3-, Xe in [XeF8], Mo/W in [M(CN)8]^4-, Zr, Hf, Ce, Th, U (CN=8)",
+    "materials": "S8 molecule (crown), scheelite CaWO4, zircon ZrSiO4, garnet sites",
+    "biology": "Ca^2+ in calmodulin/EF-hand proteins",
+    "chemistry": "[TaF8]^3-, [XeF8]^2-, [Mo(CN)8]^4-, S8 molecule"
+  },
+  "antiprism_5fold": {
+    "periodic_table": "La^3+, Ce^3+, Th^4+, U^4+ in CN=10 complexes",
+    "materials": "Alpha/beta boron B12 icosahedra subunits, boron carbide B4C",
+    "biology": "All icosahedral virus capsids (poliovirus, adenovirus, rhinovirus, HBV)",
+    "chemistry": "[Ce(NO3)5]^2-, carborane [B12H12]^2-"
+  },
+  "antiprism_6fold": {
+    "periodic_table": "FCC/HCP metals bulk CN=12: Cu, Ag, Au, Ni, Al, Pt; Th in Th(BH4)4",
+    "materials": "FCC metals, HCP metals",
+    "biology": "Some protein crystal packing, ferritin variants",
+    "chemistry": "Th(BH4)4, Ce/Th CN=12 complexes"
+  },
+  "antiprism_7fold": {
+    "periodic_table": "Th in Th(BH4)4 CN=14",
+    "materials": "BCC metals extended CN=14 (8+6): Fe, W, Mo, Cr, V, Nb, Ta",
+    "biology": "Not observed",
+    "chemistry": "Th(BH4)4 \u2014 extremely rare CN=14"
+  },
+  "antiprism_8fold": {
+    "periodic_table": "Not observed (CN=16)",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "antiprism_9fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "antiprism_10fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "antiprism_11fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "antiprism_12fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_3fold": {
+    "periodic_table": "Mo in MoS2, W in WS2, Ta in [Ta(CH3)6]^-, Re in dithiolene complexes",
+    "materials": "MoS2 (molybdenite), WS2, NbS2, TaS2, NiAs structure",
+    "biology": "Not common; some phosphoryl transfer transition states",
+    "chemistry": "W(CH3)6, [Re(S2C2Ph2)3]^-, tris(dithiolene) complexes"
+  },
+  "prism_4fold": {
+    "periodic_table": "Cs in CsCl structure CN=8",
+    "materials": "CsCl, fluorite CaF2/UO2/CeO2/ZrO2, BaTiO3",
+    "biology": "Not observed naturally",
+    "chemistry": "Metallosupramolecular Pd/Pt cages, actinide CN=8 cubic"
+  },
+  "prism_5fold": {
+    "periodic_table": "Not observed (5-fold forbidden)",
+    "materials": "Quasicrystal local motifs only",
+    "biology": "Some 5-fold channel proteins",
+    "chemistry": "Supramolecular cage assemblies only"
+  },
+  "prism_6fold": {
+    "periodic_table": "ALL HCP metals: Mg, Ti, Zr, Co, Zn, Cd, Os, Ru, Re, Y, Sc",
+    "materials": "Ice Ih, graphite, apatite, beryl, quartz, mica",
+    "biology": "Cork cells (Hooke 1665), honeybee comb, insect eye facets, collagen fibril packing",
+    "chemistry": "Melamine-cyanuric rosettes, MOF-74 channels, cyclohexane chair"
+  },
+  "prism_7fold": {
+    "periodic_table": "Not observed (7-fold forbidden)",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_8fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_9fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_10fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_11fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "prism_12fold": {
+    "periodic_table": "Not observed",
+    "materials": "Not observed",
+    "biology": "Not observed",
+    "chemistry": "Not observed"
+  },
+  "helix_6": {
+    "periodic_table": "Se/Te helical chain allotropes",
+    "materials": "DNA 6-helix bundles (nanotechnology), poly(glycine) II",
+    "biology": "Actin filament 13:6 helix, collagen-related assemblies, bunyavirus nucleocapsids",
+    "chemistry": "Peptide nanotubes, metal-organic helical polymers, cyclodextrin channels"
+  },
+  "helix_8": {
+    "periodic_table": "Not applicable",
+    "materials": "Synthetic peptide nanotubes, bacteriophage tail fibers",
+    "biology": "RFC-PCNA clamp loader spiral, archaeal flagella, bacteriophage tail proteins",
+    "chemistry": "Synthetic helical peptide nanotubes"
+  },
+  "helix_10": {
+    "periodic_table": "Not applicable",
+    "materials": "B-form DNA (10 bp/turn in fiber), DNA nanotechnology bundles",
+    "biology": "B-form DNA (most common in cells), transcription factor binding sites, collagen 10/3 helix",
+    "chemistry": "DNA crystal structures, designed DNA nanostructures, helical foldamers"
+  },
+  "helix_12": {
+    "periodic_table": "Not applicable",
+    "materials": "Z-DNA (12 bp/turn), isotactic polypropylene variants",
+    "biology": "Bacteriophage tail tubes, CaMKII 12-subunit rings",
+    "chemistry": "Metal-organic 12-fold screw axes, gamma-cyclodextrin stacks"
+  },
+  "helix_18": {
+    "periodic_table": "Not applicable",
+    "materials": "Octadecameric collagen-like peptide assemblies",
+    "biology": "18-chain collagen supercoils (6 trimers), TMV-related rod viruses",
+    "chemistry": "Peptide nanotubes, 18-crown-6 derived helical polymers"
+  },
+  "torus_7": {
+    "periodic_table": "Not applicable",
+    "materials": "Not observed in inorganic structures",
+    "biology": "GroEL heptameric ring, GroES heptamer, archaeal 20S proteasome alpha/beta rings",
+    "chemistry": "Beta-cyclodextrin (7 glucose units) \u2014 most pharmaceutically used cyclodextrin"
+  },
+  "torus_8": {
+    "periodic_table": "Not applicable",
+    "materials": "S8 crown molecule, Se8/Te8 analogs",
+    "biology": "TRiC/CCT chaperonin octameric rings, E. coli ATP synthase c8-ring, histone octamer nucleosome",
+    "chemistry": "S8 cyclooctasulfur, gamma-cyclodextrin (8 glucose), 24-crown-8 ether"
+  },
+  "torus_10": {
+    "periodic_table": "Not applicable",
+    "materials": "Not common",
+    "biology": "Yeast mitochondrial ATP synthase c10-ring, some archaeal sliding clamps",
+    "chemistry": "Cucurbit[10]uril CB[10], cyclodecane"
+  },
+  "torus_12": {
+    "periodic_table": "Not applicable",
+    "materials": "Not standard",
+    "biology": "V-type ATPase c12-ring (T. thermophilus), CaMKII dodecameric hub, TRAP-12 (B. halodurans)",
+    "chemistry": "36-crown-12 macrocycle, macrocyclic peptides"
+  },
+  "torus_14": {
+    "periodic_table": "Not applicable",
+    "materials": "Not standard",
+    "biology": "CaMKII 14-mer assembly, GroEL full 14-mer (2\u00d77), spinach chloroplast ATP synthase c14-ring",
+    "chemistry": "Large macrocyclic ligands with 14 donors"
+  },
+  "truncated_tetrahedron": {
+    "periodic_table": "Not standard CN=12 (cuboctahedron/icosahedron used instead)",
+    "materials": "MOF secondary building units, Pd6L4 Fujita cage, DNA polyhedra assemblies",
+    "biology": "Engineered protein cages, DNA origami nanocontainers",
+    "chemistry": "Pd6L4 cage (Fujita), [6+12] imine cages, DNA truncated tetrahedra"
+  },
+  "truncated_octahedron": {
+    "periodic_table": "Not direct; related to BCC Wigner-Seitz cell",
+    "materials": "Sodalite/zeolite beta-cage (LTA, FAU, SOD), BCC Wigner-Seitz cell (ALL BCC metals), clathrate hydrate cages, MOF-5 pores",
+    "biology": "Clathrin mini-coat assemblies, DNA origami, engineered protein cages",
+    "chemistry": "Zeolite synthesis (A, X, Y), MOF-5 cavities, clathrate 5^12.6^2 cage"
+  },
+  "fullerene_c60": {
+    "periodic_table": "Carbon (Z=6); K3C60 SC Tc=18K, Cs3C60 Tc=38K",
+    "materials": "Fullerite (FCC crystal), K3C60/Rb3C60/Cs3C60 SC, C60-PCBM solar cells, endohedrals He@C60",
+    "biology": "Radical sponge antioxidant, drug delivery, HIV protease inhibitor, neuroprotection, found in shungite",
+    "chemistry": "Truncated icosahedron Ih, accepts 6 electrons, Diels-Alder at [6,6] bonds, C60-PCBM"
+  }
+}
