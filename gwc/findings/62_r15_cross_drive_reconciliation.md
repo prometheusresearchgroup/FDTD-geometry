@@ -26,7 +26,7 @@ This is a load-bearing constraint: the C_potential framework as a pure logarithm
 
 | Parameter | Value |
 |---|---|
-| Data source | `cipher_v12/fdtd_results_t13_pilot/` (BOX-2 178.105.112.40) |
+| Data source | `cipher_v12/fdtd_results_t13_pilot/` (BOX-2 <BOX2_IP>) |
 | Shape ids | 0003 (Tetrahedron), 0006 (Octahedron), 0008 (Pentagonal Bipyramid), 0011 (Square Antiprism), 0016 (Icosahedron), 0017 (Cuboctahedron), 0018 (Heptagonal Prism), 0414 (16cell), 0584 (tetra_sp3_distorted) |
 | Drive contexts | drive_idx 0 (K=2, ratio=1.000), 1 (K=3, τ=1.839), 2 (K=5, τ=1.966), 3 (K=8, τ=1.996) |
 | Decoherence steps | 21 steps: 0.10, 0.12, …, 0.50 (linear 0.02 spacing) |

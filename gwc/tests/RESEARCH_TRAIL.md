@@ -1231,7 +1231,7 @@ Hetzner JJ phase-1 still running at session close (~ETA 2026-05-15 ~00:00 UTC). 
 
 **Trigger.** User session-open: "We'll be working in the GWC folder as well as some of the cipher folder and the GPG project. Tere should be some tests running or completing or have completed on both the hertzner boxes."
 
-**Investigation.** Project brain + Memory Cortex + SESSION_STATE queried; both Hetzner boxes inspected via SSH. BOX-1 (<BOX1_IP>): T-19 v2 Stage 2 PHC running with 8 workers @ 99%+ CPU, 384/756 configs (~51%), ETA ~17h remaining. BOX-2 (178.105.112.40): IDLE since 2026-05-17 04:48 UTC; t13_full_box2 sweep COMPLETED 2026-05-17 (DONE in 107448s/29.85h; counts ok=16128, skip=8736, skip_non_convex=336, error=0). Per `[[project_hetzner_compute_boxes]]` cost-discipline rule, BOX-2 had been idle ~36h.
+**Investigation.** Project brain + Memory Cortex + SESSION_STATE queried; both Hetzner boxes inspected via SSH. BOX-1 (<BOX1_IP>): T-19 v2 Stage 2 PHC running with 8 workers @ 99%+ CPU, 384/756 configs (~51%), ETA ~17h remaining. BOX-2 (<BOX2_IP>): IDLE since 2026-05-17 04:48 UTC; t13_full_box2 sweep COMPLETED 2026-05-17 (DONE in 107448s/29.85h; counts ok=16128, skip=8736, skip_non_convex=336, error=0). Per `[[project_hetzner_compute_boxes]]` cost-discipline rule, BOX-2 had been idle ~36h.
 
 **Finding.** Per user decision: launch T-13 ids 0..299 (the *other half* of the catalog, since BOX-2 already covered 300..599) on BOX-2, and analyse the existing 300..599 results in-place rather than pulling 16 GB.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# BOX-2 (Hetzner CPX62 at 178.105.112.40) queue orchestrator.
+# BOX-2 (Hetzner CPX62 at <BOX2_IP>) queue orchestrator.
 #
 # Polls for the JJ phase-1 producer-fix re-run (PID 5963) to complete, then
 # fires F9 → F1 → HPC-039 → F2 → F3 sequentially with 16 workers each. This
@@ -152,7 +152,7 @@ date -u
 echo "Total elapsed: see logs/box2_queue/queue_master.log timestamps."
 echo ""
 echo "Next steps (pull artifacts back to local):"
-echo "  rsync -avz root@178.105.112.40:/root/tpu_resim_2026_05_09/results_test_jj/  results_test_jj_box2/"
-echo "  rsync -avz root@178.105.112.40:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_rotational/rot_*_prism_13fold.json  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_rotational/"
-echo "  rsync -avz root@178.105.112.40:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_5d/  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_5d/"
-echo "  rsync -avz root@178.105.112.40:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_6d/  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_6d/"
+echo "  rsync -avz root@<BOX2_IP>:/root/tpu_resim_2026_05_09/results_test_jj/  results_test_jj_box2/"
+echo "  rsync -avz root@<BOX2_IP>:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_rotational/rot_*_prism_13fold.json  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_rotational/"
+echo "  rsync -avz root@<BOX2_IP>:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_5d/  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_5d/"
+echo "  rsync -avz root@<BOX2_IP>:/root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_6d/  /root/rhetroiluso/project_prometheus/research_data_raw/cipher_v12/fdtd_results_6d/"

@@ -215,7 +215,7 @@ NOT a launch proposal. Pre-registration §F1 explicitly says "Halt and debug bef
 
 ## Data provenance
 
-- **Raw data**: BOX-2 (178.105.112.40), path `/root/tpu_resim_2026_05_09/cipher_v12/fdtd_results_t17_phase2/`, 81 subdirs (one per `(shape, topology, decoh)` config), each containing `meta.json`, `derived_speeds.json`, `poynting_midpoint.npy`, `poynting_at_B.npy`, `vert_field_A_ez.npy`, `vert_field_B_ez.npy`, `freqs.npy`. Total ~366 MB on BOX-2.
+- **Raw data**: BOX-2 (<BOX2_IP>), path `/root/tpu_resim_2026_05_09/cipher_v12/fdtd_results_t17_phase2/`, 81 subdirs (one per `(shape, topology, decoh)` config), each containing `meta.json`, `derived_speeds.json`, `poynting_midpoint.npy`, `poynting_at_B.npy`, `vert_field_A_ez.npy`, `vert_field_B_ez.npy`, `freqs.npy`. Total ~366 MB on BOX-2.
 - **Producer**: `/root/tpu_resim_2026_05_09/test_t17_phase2_dim_speed.py`, sha256 `2aae2b11eb4400c303cb8982e46d33af6796a5fde2e53202b24e045203fe5e46`. Pilot log: `/root/tpu_resim_2026_05_09/logs/t17_phase2.log` (81 configs / 4.0 min wall / 16 workers; 0 failed; 0 skipped).
 - **Local pull (JSON only, ~110 KB)**: `data/t17_phase2_results/*/derived_speeds.json` + `*/meta.json`. The raw `.npy` traces remain on BOX-2 and were NOT pulled (per task instruction "don't pull 366M of raw npy"). Future Phase 3 phase-velocity work will need the `.npy` traces; ad-hoc fetch via `rsync --include='*_ez.npy'` when needed.
 - **Producer snapshot (local)**: `data/t17_phase2_results/test_t17_phase2_dim_speed.py.snapshot` (immutable copy for reproducibility).

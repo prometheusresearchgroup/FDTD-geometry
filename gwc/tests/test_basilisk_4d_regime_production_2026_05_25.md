@@ -169,7 +169,7 @@ Required code (some exists, some new):
 | Comparison pipeline | `scripts/basilisk_driver/compare_eta_to_cipher.py` (to build) |
 | Orchestrator | `scripts/orchestrate_4d_regime_sweep.sh` (to build) |
 | BOX-1 | root@<BOX1_IP> (BASILISK 25-02 installed) |
-| BOX-2 | root@178.105.112.40 (BASILISK install pending) |
+| BOX-2 | root@<BOX2_IP> (BASILISK install pending) |
 | Output root | `/root/basilisk_runs/` (per-box) |
 | Result aggregation | `analyses/basilisk_4d_regime_2026-05-25/` |
 

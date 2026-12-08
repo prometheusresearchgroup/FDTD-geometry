@@ -110,8 +110,8 @@ date -u
 
 echo ""
 echo "Pull artifacts back to local:"
-echo "  rsync -avz root@178.105.112.40:/root/tpu_resim_2026_05_09/results_bc_trap_composite/  results_bc_trap_composite_box2/"
-echo "  rsync -avz root@178.105.112.40:/root/tpu_resim_2026_05_09/results_photon_harvest/      results_photon_harvest_box2/"
-echo "  rsync -avz root@178.105.112.40:/root/tpu_resim_2026_05_09/results_jj_cl_2/             results_jj_cl_2_box2/"
+echo "  rsync -avz root@<BOX2_IP>:/root/tpu_resim_2026_05_09/results_bc_trap_composite/  results_bc_trap_composite_box2/"
+echo "  rsync -avz root@<BOX2_IP>:/root/tpu_resim_2026_05_09/results_photon_harvest/      results_photon_harvest_box2/"
+echo "  rsync -avz root@<BOX2_IP>:/root/tpu_resim_2026_05_09/results_jj_cl_2/             results_jj_cl_2_box2/"
 echo ""
 echo "Analysis plans: tests/PRE_PLANNED_ANALYSES.md §T-B2-7 (BC-Trap), §T-B2-8 (harvest), §T-B2-9 (JJ-CL-2)"

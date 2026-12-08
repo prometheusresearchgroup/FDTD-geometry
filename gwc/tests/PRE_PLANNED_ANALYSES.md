@@ -6,7 +6,7 @@
 
 **Box assignments + standing rules:**
 - BOX-1 (<BOX1_IP>): JJ phase-1 (original protocol) → wall-material chain → 6-test new battery
-- BOX-2 (178.105.112.40): JJ phase-1 producer-fix re-run → F9 → F1 → HPC-039 → F2 → F3
+- BOX-2 (<BOX2_IP>): JJ phase-1 producer-fix re-run → F9 → F1 → HPC-039 → F2 → F3
 - Both per `[[project_hetzner_compute_boxes]]`
 
 ---
@@ -27,7 +27,7 @@
 1. **Sanity check vs BOX-1 pickle (existing original-protocol data).** For 5 randomly sampled configs, verify that `vert_spec_A` (squared-magnitude legacy field) on BOX-2 matches BOX-1 pickle's `vert_spec_A` to <1e-6 relative error. If mismatch, the patch broke backward compat and we have a problem (it shouldn't — engine_v2 contract guarantees).
 2. **Verify phase preservation.** Pick one prism_7fold near_field config. Compute `np.angle(vert_spec_A_complex[probe_0, peak_0])` — should be a non-zero, non-trivial value (not all 0s, not all the same).
 3. **Verify raw Ez trace consistency.** For one config, recompute `np.fft.rfft(vert_field_A_ez_trace[probe_0])` and confirm it matches `vert_spec_A_complex[probe_0]` to numerical precision (~1e-12). This proves the trace + complex FFT are mutually consistent.
-4. **Sync results back to local + archive.** `rsync -avz root@178.105.112.40:/root/tpu_resim_2026_05_09/results_test_jj/ results_test_jj_box2_producerfix/` — this becomes the canonical phase-preserving pickle going forward.
+4. **Sync results back to local + archive.** `rsync -avz root@<BOX2_IP>:/root/tpu_resim_2026_05_09/results_test_jj/ results_test_jj_box2_producerfix/` — this becomes the canonical phase-preserving pickle going forward.
 5. **Re-run blocked downstream analyses.**
    - **P1 polarization** — finding doc 29 was honest-negative because Ex/Ey weren't in pickle; with `vert_spec_*_complex.npy` we get phase + Ez direction at minimum. Document that **full polarization (Stokes) still needs Ex/Ey/Ez vector probes**, not just Ez complex; flag for next-gen producer fix if needed.
    - **P2 transfer entropy** — finding doc 30 had to use frequency-ordered Schreiber adapter due to missing time series. With `vert_field_*_ez_trace.npy` we can run **classical Schreiber 2000 transfer entropy** properly. Re-run `info_flow_jj_682.py` against new pickle.
@@ -55,7 +55,7 @@
 **Analysis plan when complete:**
 
 1. **Verify schema match.** `python3 -c "import json; assert sorted(json.load(open('rot_425_prism_13fold.json')).keys()) == sorted(json.load(open('rot_326_prism_7fold.json')).keys()), 'schema mismatch'"`
-2. **Sync to canonical cipher_v12 location** (already at the right path on BOX-2 → `rsync -avz root@178.105.112.40:.../fdtd_results_rotational/rot_4??_prism_13fold.json` to local).
+2. **Sync to canonical cipher_v12 location** (already at the right path on BOX-2 → `rsync -avz root@<BOX2_IP>:.../fdtd_results_rotational/rot_4??_prism_13fold.json` to local).
 3. **Re-run CMT predictor v2 validation.** Per the F9+HPC-039 agent's blocking note #5: `cd /root/tpu_resim_2026_05_09 && python3 validate_cmt_predictor_v2.py` — quantify the prism_13fold predictor match-rate gain on the 56/682 fallback configs. **Expected:** match rate for prism_13 configs lifts from v1-TE11-fallback baseline to cipher-bf-driven CMT v2 level.
 4. **Update `[[project_cipher_v13_gap_inventory]]`** — Gap C6 (prism_13 has no cipher_v12 entry) gets STATUS=CLOSED.
 5. **Update CMT v2 finding doc 24** — add a "post-F9 follow-up" section documenting the match-rate change.

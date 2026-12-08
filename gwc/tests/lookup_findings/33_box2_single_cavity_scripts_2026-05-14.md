@@ -1,7 +1,7 @@
 # 33 -- Box-2 Single-Cavity Scripts: F9 (prism_13fold cipher_v12 entry generator) + HPC-039 (seven-fold envelope-lock phase-preserving re-run)
 
 **Date:** 2026-05-14 (drafted), smoke-tested 2026-05-15
-**Box:** CPX62 Hetzner (178.105.112.40, 16 vCPU AMD, 30 GB RAM)
+**Box:** CPX62 Hetzner (<BOX2_IP>, 16 vCPU AMD, 30 GB RAM)
 **Time cap:** 45 min (met)
 **Engine:** `tpu_resim_engine_v2.EMFDTD3DMaterial` (patched, phase-preserving probes via `field_component_at`)
 **Sister docs:**

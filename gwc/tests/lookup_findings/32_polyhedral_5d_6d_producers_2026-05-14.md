@@ -5,7 +5,7 @@
 Session-checklist 2026-05-14 entries F2 and F3 are tagged QUEUED-HETZNER:
 mirror the original cipher_v12 4D polyhedral FDTD producer with the
 K-nacci drive ratio bumped to 1.755 (K=5) and 1.928 (K=8), so they can
-be launched on BOX-2 (CPX62 178.105.112.40) after the JJ phase-1
+be launched on BOX-2 (CPX62 <BOX2_IP>) after the JJ phase-1
 producer finishes. Per Thread 25 (`25_dataset_5d6d_inventory_2026-05-14.md`),
 the 5D / 6D label is the DRIVE-PROGRAM axis (K-nacci injection ratio),
 NOT a 5- or 6-spatial-dimension polytope; cavity geometry stays the

@@ -222,7 +222,7 @@ If this session disconnects and a new Claude picks up, the state is:
 
 | Item | State | Where |
 |---|---|---|
-| T-13 full sweep (300 shapes × 4 drives × 21 decoh) | RUNNING ~120/25200 | BOX-2 (178.105.112.40), ETA ~50h |
+| T-13 full sweep (300 shapes × 4 drives × 21 decoh) | RUNNING ~120/25200 | BOX-2 (<BOX2_IP>), ETA ~50h |
 | T-13 full ids 0-299 | QUEUED, waiting for BOX-1 capacity | BOX-1 (<BOX1_IP>), behind jj_wall_sigma ~12h ETA |
 | T-18B noise-drive sim | PRODUCER BUILT, NOT LAUNCHED | BOX-1, awaiting capacity |
 | T-19 v2 Stage 1 (analysis on T-13 pilot) | **COMPLETE — PARTIAL verdict (P1 PASS, P4-strict INDETERMINATE, P5 FAIL)** | Finding 63 (`findings/63_t19_v2_stage1_mode_selection.md`) |

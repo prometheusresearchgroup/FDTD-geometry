@@ -44,6 +44,6 @@ Output: `vol-NNNNN.bin (u.x,u.y,u.z,f)` → `read_volume.py` + vortex/helicity/c
 
 ## 6. Provenance
 - Driver `torus_twophase.c` (argv: `<torus_r> <drive_f> <seed>`); dispatch `dispatch_torus_prod.sh`.
-- BOX-1 root@<BOX1_IP> (3D), BOX-2 root@178.105.112.40 (4D); output `/root/basilisk_runs/torus_*`.
+- BOX-1 root@<BOX1_IP> (3D), BOX-2 root@<BOX2_IP> (4D); output `/root/basilisk_runs/torus_*`.
 - Anchors: box finding §6.1; handedness review; BASILISK fluid-layer status doc.
 - **Option B (fully-filled single-phase)** = the fidelity upgrade after this (pressure-pin / artificial-compressibility), per the status doc.

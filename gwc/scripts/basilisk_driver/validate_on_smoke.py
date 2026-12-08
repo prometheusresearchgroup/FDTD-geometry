@@ -43,8 +43,8 @@ from cipher_overlay_volume import cipher_read_volume  # noqa: E402
 
 
 DEFAULT_LOCAL = Path("/root/smoke_vol_test_pulled")
-SPEC_REMOTE = "root@178.105.112.40:/root/basilisk_runs/smoke_vol_test/"
-FALLBACK_REMOTE = "root@178.105.112.40:/root/basilisk_runs/dual_4d_A_s1/"
+SPEC_REMOTE = "root@<BOX2_IP>:/root/basilisk_runs/smoke_vol_test/"
+FALLBACK_REMOTE = "root@<BOX2_IP>:/root/basilisk_runs/dual_4d_A_s1/"
 FALLBACK_LOCAL = Path("/root/dual_4d_A_s1_smoke_slice")
 
 

@@ -1,7 +1,7 @@
 """T-17 PHASE 2 analysis — Effective propagation speed per cipher dim regime.
 
 Reads per-config `derived_speeds.json` + `meta.json` from
-`data/t17_phase2_results/` (pulled from BOX-2 178.105.112.40 path
+`data/t17_phase2_results/` (pulled from BOX-2 <BOX2_IP> path
 `/root/tpu_resim_2026_05_09/cipher_v12/fdtd_results_t17_phase2/`),
 applies the pulse-center-offset correction (subtract step 200 * dt from
 `t_first_arrival_s`), and computes corrected v_eff/c per cell.
