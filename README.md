@@ -64,4 +64,4 @@ scripts carry absolute paths from the original server; adjust paths for your mac
 
 ## License
 
-See [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE). Copyright 2026 Jonathan Shelton.
